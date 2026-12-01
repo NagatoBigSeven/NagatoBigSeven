@@ -34,7 +34,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## JavaScript
 
 <p><a href="https://github.com/RMvdesi/obsidian-prism">RMvdesi/obsidian-prism</a> — Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0)</p>
-<p><a href="https://github.com/crhywun/g1-acq">crhywun/g1-acq</a> — </p>
 <p><a href="https://github.com/jing1312/nature-figure-skill">jing1312/nature-figure-skill</a> — 追求每一张图的完美，支持直接修改图片，让每一张图都经得起审稿人的追问</p>
 <p><a href="https://github.com/c1overzz/dsh-bili-scroll">c1overzz/dsh-bili-scroll</a> — DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你</p>
 <p><a href="https://github.com/conorbronsdon/avoid-ai-writing">conorbronsdon/avoid-ai-writing</a> — Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.</p>
@@ -65,7 +64,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/ev-ev/mLearn">ev-ev/mLearn</a> — A cross-platform desktop application made for Super-Fast Language Learning by immersion. Watch your favourite content in your target language.</p>
 <p><a href="https://github.com/google-deepmind/synthidbio">google-deepmind/synthidbio</a> — SynthID Bio is a family of methods developed by Google DeepMind for embedding highly detectable yet function-preserving watermarks directly into AI-generated biological sequences and structures.</p>
 <p><a href="https://github.com/feiniaoyun/feiniaoyun">feiniaoyun/feiniaoyun</a> — </p>
-<p><a href="https://github.com/hicccc77/WeFlow">hicccc77/WeFlow</a> — WeFlow - 一个本地的微信聊天记录导出和年度报告应用</p>
 <p><a href="https://github.com/MiniMax-AI/MiniMax-M2">MiniMax-AI/MiniMax-M2</a> — MiniMax-M2, a model built for Max coding &amp; agentic workflows.</p>
 <p><a href="https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery">usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery</a> — [NeurIPS2025] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition</p>
 <p><a href="https://github.com/NagatoBigSeven/Nagato-no-Quantum-Information-Notes">NagatoBigSeven/Nagato-no-Quantum-Information-Notes</a> — Nagato&#x27;s Markdown notes of HKUST course PHYS1007 - Quantum Information for Everyone taught by Prof. Shilin Huang in Spring Semester 2024-25, with formulas rendered in LaTex. Simplified Chinese version only. Use Obsidian to open.</p>
@@ -118,6 +116,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/deepseek-ai/DeepSpec">deepseek-ai/DeepSpec</a> — DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</p>
 <p><a href="https://github.com/NagatoBigSeven/Agent-and-Wolf">NagatoBigSeven/Agent-and-Wolf</a> — An ReAct agent that role-plays as the heroine &quot;Wise Wolf&quot; Holo of Isuna Hasekura‘s light novel Spice and Wolf</p>
 <p><a href="https://github.com/Yuan1z0825/nature-skills">Yuan1z0825/nature-skills</a> — 符合nature论文学术表达和科研绘图的Skill</p>
+<p><a href="https://github.com/agent-infra/sandbox">agent-infra/sandbox</a> — All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.</p>
 ## Rust
 
 <p><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a> — Professional Antigravity Account Manager &amp; Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</p>
@@ -140,6 +139,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/XiaoDuoYa/codex-with-chatgpt">XiaoDuoYa/codex-with-chatgpt</a> — ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.</p>
 <p><a href="https://github.com/morluto/rea">morluto/rea</a> — Reverse engineer anything with agents, from app behavior down to native binaries.</p>
 <p><a href="https://github.com/shd101wyy/vscode-markdown-preview-enhanced">shd101wyy/vscode-markdown-preview-enhanced</a> — One of the &quot;BEST&quot; markdown preview extensions for Visual Studio Code</p>
+<p><a href="https://github.com/hicccc77/WeFlow">hicccc77/WeFlow</a> — WeFlow - 一个本地的微信聊天记录导出和年度报告应用</p>
 <p><a href="https://github.com/langchain-ai/openwiki">langchain-ai/openwiki</a> — OpenWiki is a CLI that writes and maintains agent documentation for your codebase.</p>
 <p><a href="https://github.com/xingwudao/xquant-beginner">xingwudao/xquant-beginner</a> — 《XQuant：人人都是量化交易员》量化交易入门与自学开源书：用 AI 和 Python 从零跑通策略回测、风险评估、交易执行和因子研究。</p>
 ## Typst
@@ -161,4 +161,4 @@ Public GitHub contributor attribution for AdsMind and CatDT; commit attribution 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-11-30T08:24:28.943773+00:00 · UTC.
+Snapshot: 2026-12-01T16:07:07.095120+00:00 · UTC.
