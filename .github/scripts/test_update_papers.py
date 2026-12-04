@@ -1,7 +1,8 @@
 import tempfile
 from pathlib import Path
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
+import urllib.error
 from xml.sax.saxutils import escape
 import update_papers as p
 
@@ -27,11 +28,30 @@ class PaperTests(unittest.TestCase):
     def test_secure_request_exact_ids(self):
         with patch.object(p.urllib.request, 'urlopen') as open_url:
             open_url.return_value.__enter__.return_value.read.return_value = feed()
-            self.assertEqual(len(p.fetch_papers()), 3)
+            self.assertEqual(len(p.fetch_papers()), len(p.CONFIRMED_IDS))
             request = open_url.call_args.args[0]
             self.assertTrue(request.full_url.startswith('https://export.arxiv.org/'))
             self.assertNotIn('search_query', request.full_url)
             self.assertNotIn('context', open_url.call_args.kwargs)
+
+    def test_retries_transient_429_and_succeeds(self):
+        ok_resp = MagicMock()
+        ok_resp.__enter__.return_value.read.return_value = feed()
+        err429 = urllib.error.HTTPError('https://export.arxiv.org/', 429, 'Too Many Requests', {'Retry-After': '7'}, None)
+        with patch.object(p.urllib.request, 'urlopen', side_effect=[err429, err429, ok_resp]) as open_url, \
+             patch.object(p.time, 'sleep') as sleep:
+            self.assertEqual(len(p.fetch_papers()), len(p.CONFIRMED_IDS))
+            self.assertEqual(open_url.call_count, 3)
+            self.assertEqual(sleep.call_count, 2)
+            sleep.assert_called_with(7.0)
+
+    def test_does_not_retry_non_transient_404(self):
+        err404 = urllib.error.HTTPError('https://export.arxiv.org/', 404, 'Not Found', {}, None)
+        with patch.object(p.urllib.request, 'urlopen', side_effect=err404) as open_url, \
+             patch.object(p.time, 'sleep') as sleep, self.assertRaises(urllib.error.HTTPError):
+            p.fetch_papers()
+        self.assertEqual(open_url.call_count, 1)
+        sleep.assert_not_called()
 
     def docs(self, directory, bad_cn=False):
         originals = {}
@@ -86,7 +106,15 @@ class PaperTests(unittest.TestCase):
 
     def test_cli_reports_failure(self):
         with patch.object(p, 'update_readmes', side_effect=OSError('offline')):
-            self.assertEqual(p.main(), 1)
+            self.assertEqual(p.main([]), 1)
+
+    def test_cli_skips_only_transient_errors_when_flagged(self):
+        err429 = urllib.error.HTTPError('https://export.arxiv.org/', 429, 'Too Many Requests', {}, None)
+        with patch.object(p, 'update_readmes', side_effect=err429):
+            self.assertEqual(p.main(['--skip-on-transient']), 0)
+            self.assertEqual(p.main([]), 1)
+        with patch.object(p, 'update_readmes', side_effect=ValueError('incomplete')):
+            self.assertEqual(p.main(['--skip-on-transient']), 1)
 
 
 if __name__ == '__main__':

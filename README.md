@@ -226,10 +226,11 @@ A self-evolving multi-agent digital twin for autonomous heterogeneous catalyst d
 
 <!-- PAPERS:START -->
 | # | Paper | Status |
-|:-:|:------|:-------|
-| 1 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Under review · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
-| 2 | **Autonomous Heterogeneous Catalyst Discovery** with a Self-Evolving Multi-Agent Digital Twin | Under review · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
-| 3 | **From Knowledge to Action:** Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry | [arXiv:2605.03205](https://arxiv.org/abs/2605.03205) |
+|:-:|:------|:------|
+| 1 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | Submitted · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
+| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Under review · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
+| 3 | **Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin** | Under review · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
+| 4 | **From Knowledge to Action:** Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry | [arXiv:2605.03205](https://arxiv.org/abs/2605.03205) |
 <!-- PAPERS:END -->
 
 <!-- SHOWROOM:START -->

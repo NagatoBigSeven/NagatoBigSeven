@@ -2,17 +2,22 @@
 from datetime import datetime
 from pathlib import Path
 import re
+import socket
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
 # Add IDs only after the owner confirms authorship.
-CONFIRMED_IDS = ("2606.19152", "2606.05050", "2605.03205")
+CONFIRMED_IDS = ("2611.37553", "2606.19152", "2606.05050", "2605.03205")
 AUTHOR = "Zongmin Zhang"
 NS = {"atom": "http://www.w3.org/2005/Atom"}
 START, END = "<!-- PAPERS:START -->", "<!-- PAPERS:END -->"
 REPO = Path(__file__).resolve().parents[2]
+RETRY_DELAYS = (5, 15, 30)
+TRANSIENT_HTTP_CODES = {429, 500, 502, 503, 504}
 
 
 def paper_block(content):
@@ -68,15 +73,42 @@ def parse_feed(data):
     return sorted(papers.values(), key=lambda paper: paper["published"], reverse=True)
 
 
+def is_transient_error(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in TRANSIENT_HTTP_CODES
+    return isinstance(error, (urllib.error.URLError, TimeoutError, socket.timeout))
+
+
+def retry_delay(error, default_delay):
+    if isinstance(error, urllib.error.HTTPError) and error.headers:
+        header = error.headers.get("Retry-After")
+        if header:
+            try:
+                seconds = float(header.strip())
+                if seconds > 0:
+                    return min(seconds, 60.0)
+            except ValueError:
+                pass
+    return default_delay
+
+
 def fetch_papers():
     query = urllib.parse.urlencode({"id_list": ",".join(CONFIRMED_IDS),
                                    "max_results": len(CONFIRMED_IDS)})
     request = urllib.request.Request(
         "https://export.arxiv.org/api/query?" + query,
         headers={"User-Agent": "NagatoBigSeven-GithubProfile/2.0 (mailto:zzmhkust@gmail.com)"})
-    # Default HTTPS context verifies certificates; never disable it.
-    with urllib.request.urlopen(request, timeout=30) as response:
-        return parse_feed(response.read())
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            # Default HTTPS context verifies certificates; never disable it.
+            with urllib.request.urlopen(request, timeout=30) as response:
+                return parse_feed(response.read())
+        except Exception as error:
+            if attempt >= len(RETRY_DELAYS) or not is_transient_error(error):
+                raise
+            delay = retry_delay(error, RETRY_DELAYS[attempt])
+            print(f"Transient arXiv error ({error}); retrying in {delay:g}s...", file=sys.stderr)
+            time.sleep(delay)
 
 
 def build_table(papers, existing_statuses, is_cn=False):
@@ -112,10 +144,15 @@ def update_readmes(repo=REPO):
             path.write_text(result, encoding="utf-8")
 
 
-def main():
+def main(argv=None):
+    args = sys.argv[1:] if argv is None else list(argv)
+    skip_on_transient = "--skip-on-transient" in args
     try:
         update_readmes()
     except Exception as error:
+        if skip_on_transient and is_transient_error(error):
+            print(f"::warning::arXiv temporarily unavailable ({error}); keeping existing README tables.")
+            return 0
         print(f"Paper update failed: {error}", file=sys.stderr)
         return 1
     print("Confirmed paper metadata updated; review statuses remain owner-maintained.")
