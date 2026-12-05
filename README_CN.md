@@ -585,7 +585,8 @@ CatDT：以下图片来自仓库中的 AdsorbDiff 模块示例，分别为初始
 <a href="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml" title="查看论文与引用更新工作流"><img src="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml/badge.svg" height="20" alt="README 更新工作流状态" /></a>
 
 <!-- QUOTE:START -->
-> “探索未知，步履不停。”
+> “春有百花秋有月，夏有凉风冬有雪。”  
+> —— *释绍昙 《颂古五十五首其一》*
 <!-- QUOTE:END -->
 
 </div>
