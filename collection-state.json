@@ -1,6 +1,12 @@
 {
   "stars": [
     {
+      "name": "AI4QC/ChemTriage",
+      "url": "https://github.com/AI4QC/ChemTriage",
+      "language": "Python",
+      "description": "ChemTriage: Multi-agent adversarial safety framework for autonomous chemical synthesis — physics-grounded 13-agent committee, LangGraph consensus, RAG knowledge base."
+    },
+    {
       "name": "Guyungy/damaihelper",
       "url": "https://github.com/Guyungy/damaihelper",
       "language": "HTML",
@@ -100,7 +106,7 @@
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "language": "TypeScript",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries."
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM"
     },
     {
       "name": "Predidit/Kazumi",
@@ -593,12 +599,6 @@
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "language": "Python",
       "description": "符合nature论文学术表达和科研绘图的Skill"
-    },
-    {
-      "name": "agent-infra/sandbox",
-      "url": "https://github.com/agent-infra/sandbox",
-      "language": "Python",
-      "description": "All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container."
     }
   ],
   "events": [],
