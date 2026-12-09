@@ -1,6 +1,12 @@
 {
   "stars": [
     {
+      "name": "learningmatter-mit/AtomisticSkills",
+      "url": "https://github.com/learningmatter-mit/AtomisticSkills",
+      "language": "Python",
+      "description": "Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigravity, Hermes Agent, etc)"
+    },
+    {
       "name": "AI4QC/ChemTriage",
       "url": "https://github.com/AI4QC/ChemTriage",
       "language": "Python",
@@ -593,12 +599,6 @@
       "url": "https://github.com/zhaochen0110/COMP4221-Vibe-Coding-Tutorial",
       "language": "Other",
       "description": "HKUST CSE COMP4221 (L1) - Introduction to Natural Language Processing: Tutorial on Vibe Coding & Vibe Research for LLM Research"
-    },
-    {
-      "name": "Yuan1z0825/nature-skills",
-      "url": "https://github.com/Yuan1z0825/nature-skills",
-      "language": "Python",
-      "description": "符合nature论文学术表达和科研绘图的Skill"
     }
   ],
   "events": [],
