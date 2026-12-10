@@ -10,7 +10,7 @@
       "name": "AI4QC/ChemTriage",
       "url": "https://github.com/AI4QC/ChemTriage",
       "language": "Python",
-      "description": "ChemTriage: Multi-agent adversarial safety framework for autonomous chemical synthesis — physics-grounded 13-agent committee, LangGraph consensus, RAG knowledge base."
+      "description": "ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models (arXiv:2611.37553)"
     },
     {
       "name": "Guyungy/damaihelper",

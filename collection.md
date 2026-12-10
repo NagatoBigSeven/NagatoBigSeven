@@ -78,7 +78,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## Python
 
 <p><a href="https://github.com/learningmatter-mit/AtomisticSkills">learningmatter-mit/AtomisticSkills</a> — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigravity, Hermes Agent, etc)</p>
-<p><a href="https://github.com/AI4QC/ChemTriage">AI4QC/ChemTriage</a> — ChemTriage: Multi-agent adversarial safety framework for autonomous chemical synthesis — physics-grounded 13-agent committee, LangGraph consensus, RAG knowledge base.</p>
+<p><a href="https://github.com/AI4QC/ChemTriage">AI4QC/ChemTriage</a> — ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models (arXiv:2611.37553)</p>
 <p><a href="https://github.com/WECENG/ticket-purchase">WECENG/ticket-purchase</a> — 大麦自动抢票，支持人员、城市、日期场次、价格选择</p>
 <p><a href="https://github.com/wuyoscar/GPT-Image2-Skill">wuyoscar/GPT-Image2-Skill</a> — GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing</p>
 <p><a href="https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill">Adkid-Zephyr/anti-defensive-writing-Skill</a> — 极致轻量｜阻止论文的防御性写作 | Anti-defensive writing for academic papers — 学术写作原则 Skill + prompt pack (CN/EN)</p>
@@ -161,4 +161,4 @@ Public GitHub contributor attribution for AdsMind and CatDT; commit attribution 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-09T11:24:30.371221+00:00 · UTC.
+Snapshot: 2026-12-10T14:29:16.939717+00:00 · UTC.
