@@ -68,7 +68,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery">usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery</a> — [NeurIPS2025] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition</p>
 <p><a href="https://github.com/NagatoBigSeven/Nagato-no-Quantum-Information-Notes">NagatoBigSeven/Nagato-no-Quantum-Information-Notes</a> — Nagato&#x27;s Markdown notes of HKUST course PHYS1007 - Quantum Information for Everyone taught by Prof. Shilin Huang in Spring Semester 2024-25, with formulas rendered in LaTex. Simplified Chinese version only. Use Obsidian to open.</p>
 <p><a href="https://github.com/NeuroDong/Ai-Review">NeuroDong/Ai-Review</a> — Large model-assisted paper review</p>
-<p><a href="https://github.com/zhaochen0110/COMP4221-Vibe-Coding-Tutorial">zhaochen0110/COMP4221-Vibe-Coding-Tutorial</a> — HKUST CSE COMP4221 (L1) - Introduction to Natural Language Processing: Tutorial on Vibe Coding &amp; Vibe Research for LLM Research</p>
 ## PHP
 
 <p><a href="https://github.com/ZainCheung/netease-cloud-api">ZainCheung/netease-cloud-api</a> — 网易云音乐升级API</p>
@@ -135,6 +134,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/gulucaptain/Best-Paper-Writing-Skill">gulucaptain/Best-Paper-Writing-Skill</a> — [Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</p>
 ## TypeScript
 
+<p><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)</p>
 <p><a href="https://github.com/stablyai/orca">stablyai/orca</a> — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
 <p><a href="https://github.com/XiaoDuoYa/codex-with-chatgpt">XiaoDuoYa/codex-with-chatgpt</a> — ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.</p>
 <p><a href="https://github.com/morluto/rea">morluto/rea</a> — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</p>
@@ -161,4 +161,4 @@ Public GitHub contributor attribution for AdsMind and CatDT; commit attribution 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-10T14:29:16.939717+00:00 · UTC.
+Snapshot: 2026-12-11T15:08:18.365242+00:00 · UTC.

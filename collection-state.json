@@ -1,6 +1,12 @@
 {
   "stars": [
     {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "language": "TypeScript",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+    },
+    {
       "name": "learningmatter-mit/AtomisticSkills",
       "url": "https://github.com/learningmatter-mit/AtomisticSkills",
       "language": "Python",
@@ -593,12 +599,6 @@
       "url": "https://github.com/NeuroDong/Ai-Review",
       "language": "Other",
       "description": "Large model-assisted paper review"
-    },
-    {
-      "name": "zhaochen0110/COMP4221-Vibe-Coding-Tutorial",
-      "url": "https://github.com/zhaochen0110/COMP4221-Vibe-Coding-Tutorial",
-      "language": "Other",
-      "description": "HKUST CSE COMP4221 (L1) - Introduction to Natural Language Processing: Tutorial on Vibe Coding & Vibe Research for LLM Research"
     }
   ],
   "events": [],
