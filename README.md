@@ -587,7 +587,8 @@ Only public WakaTime records are used. Until connected, no hours are shown; the 
 <a href="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml" title="View paper and quote update workflow"><img src="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml/badge.svg" height="20" alt="README update workflow status" /></a>
 
 <!-- QUOTE:START -->
-> “探索未知，步履不停。”
+> “Don't let your mind stop you.”  
+> —— *Steve Harvey*
 <!-- QUOTE:END -->
 
 </div>
