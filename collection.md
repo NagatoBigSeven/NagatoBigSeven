@@ -134,7 +134,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/gulucaptain/Best-Paper-Writing-Skill">gulucaptain/Best-Paper-Writing-Skill</a> — [Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</p>
 ## TypeScript
 
-<p><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop &amp; mobile UI + Agent Skill)</p>
+<p><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</p>
 <p><a href="https://github.com/stablyai/orca">stablyai/orca</a> — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
 <p><a href="https://github.com/XiaoDuoYa/codex-with-chatgpt">XiaoDuoYa/codex-with-chatgpt</a> — ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.</p>
 <p><a href="https://github.com/morluto/rea">morluto/rea</a> — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</p>
@@ -162,4 +162,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-14T08:35:32.081482+00:00 · UTC.
+Snapshot: 2026-12-14T14:07:46.451059+00:00 · UTC.
