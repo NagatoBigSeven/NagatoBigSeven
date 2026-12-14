@@ -14,6 +14,9 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 
 <p><a href="https://github.com/fcitx/fcitx5-rime">fcitx/fcitx5-rime</a> — Rime (中州韵) support for fcitx5</p>
 <p><a href="https://github.com/rime/weasel">rime/weasel</a> — 【小狼毫】Rime for Windows</p>
+## CSS
+
+<p><a href="https://github.com/ai4chemclub/ai4chemclub.github.io">ai4chemclub/ai4chemclub.github.io</a> — AI for Chemistry Club at HKUST — a student-led academic community exploring AI, chemistry and related AI for Science fields.</p>
 ## Dart
 
 <p><a href="https://github.com/Predidit/Kazumi">Predidit/Kazumi</a> — 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。</p>
@@ -45,9 +48,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Fzhiyu1/improv-os">Fzhiyu1/improv-os</a> — 现编OS — 一台不预装任何软件的电脑，每个应用都是 AI 当场现编的 macOS 风格网页OS · An OS where every app is improvised by AI, live</p>
 <p><a href="https://github.com/Nine-Three-Cattery/PSC-Copilot">Nine-Three-Cattery/PSC-Copilot</a> — GenAI Examiner for Cantonese-Speaking PSC Examinees</p>
 <p><a href="https://github.com/NagatoBigSeven/NagatoBigSeven.github.io">NagatoBigSeven/NagatoBigSeven.github.io</a> — My academic homepage.</p>
-## Jupyter Notebook
-
-<p><a href="https://github.com/AI4QC/AdsMind">AI4QC/AdsMind</a> — A Physics-Grounded Agent for Self-Correcting Adsorption Configuration Discovery on Heterogeneous Catalyst Surfaces</p>
 ## Kotlin
 
 <p><a href="https://github.com/antest1/GotoBrowser">antest1/GotoBrowser</a> — Android Browser for KanColle 2nd Phase (HTML5)</p>
@@ -66,8 +66,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/feiniaoyun/feiniaoyun">feiniaoyun/feiniaoyun</a> — </p>
 <p><a href="https://github.com/MiniMax-AI/MiniMax-M2">MiniMax-AI/MiniMax-M2</a> — MiniMax-M2, a model built for Max coding &amp; agentic workflows.</p>
 <p><a href="https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery">usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery</a> — [NeurIPS2025] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition</p>
-<p><a href="https://github.com/NagatoBigSeven/Nagato-no-Quantum-Information-Notes">NagatoBigSeven/Nagato-no-Quantum-Information-Notes</a> — Nagato&#x27;s Markdown notes of HKUST course PHYS1007 - Quantum Information for Everyone taught by Prof. Shilin Huang in Spring Semester 2024-25, with formulas rendered in LaTex. Simplified Chinese version only. Use Obsidian to open.</p>
-<p><a href="https://github.com/NeuroDong/Ai-Review">NeuroDong/Ai-Review</a> — Large model-assisted paper review</p>
 ## PHP
 
 <p><a href="https://github.com/ZainCheung/netease-cloud-api">ZainCheung/netease-cloud-api</a> — 网易云音乐升级API</p>
@@ -76,6 +74,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Kiterlin/anti-defensive-writing">Kiterlin/anti-defensive-writing</a> — Codex skill for removing defensive writing and strengthening prose.</p>
 ## Python
 
+<p><a href="https://github.com/tigerdyger/PaiNN-former-MLFF">tigerdyger/PaiNN-former-MLFF</a> — Hybrid PaiNN-Transformer machine learning force field for metal nanoclusters, with LASP-style data parsing, training, evaluation, and prediction export tools.</p>
 <p><a href="https://github.com/learningmatter-mit/AtomisticSkills">learningmatter-mit/AtomisticSkills</a> — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigravity, Hermes Agent, etc)</p>
 <p><a href="https://github.com/AI4QC/ChemTriage">AI4QC/ChemTriage</a> — ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models (arXiv:2611.37553)</p>
 <p><a href="https://github.com/WECENG/ticket-purchase">WECENG/ticket-purchase</a> — 大麦自动抢票，支持人员、城市、日期场次、价格选择</p>
@@ -99,7 +98,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Imbad0202/academic-research-skills">Imbad0202/academic-research-skills</a> — Academic Research Skills for Claude Code: research → write → review → revise → finalize</p>
 <p><a href="https://github.com/Imbad0202/academic-research-skills-codex">Imbad0202/academic-research-skills-codex</a> — Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows</p>
 <p><a href="https://github.com/google-deepmind/science-skills">google-deepmind/science-skills</a> — GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.</p>
-<p><a href="https://github.com/MrGeDiao/shuorenhua">MrGeDiao/shuorenhua</a> — 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.</p>
+<p><a href="https://github.com/MrGeDiao/shuorenhua">MrGeDiao/shuorenhua</a> — 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.</p>
 <p><a href="https://github.com/Mizar77/ml-paper-icons">Mizar77/ml-paper-icons</a> — </p>
 <p><a href="https://github.com/Haojae/scipilot-figure-skill">Haojae/scipilot-figure-skill</a> — SciPilot Skills family - Publication-grade scientific figure copilot for Claude Code </p>
 <p><a href="https://github.com/S1mpleWind/IssueScope">S1mpleWind/IssueScope</a> — </p>
@@ -115,7 +114,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/NVIDIA/SkillSpector">NVIDIA/SkillSpector</a> — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.</p>
 <p><a href="https://github.com/harbor-framework/terminal-bench">harbor-framework/terminal-bench</a> — Measuring and evolving with the frontier of agent work</p>
 <p><a href="https://github.com/deepseek-ai/DeepSpec">deepseek-ai/DeepSpec</a> — DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</p>
-<p><a href="https://github.com/NagatoBigSeven/Agent-and-Wolf">NagatoBigSeven/Agent-and-Wolf</a> — An ReAct agent that role-plays as the heroine &quot;Wise Wolf&quot; Holo of Isuna Hasekura‘s light novel Spice and Wolf</p>
 ## Rust
 
 <p><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a> — Professional Antigravity Account Manager &amp; Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</p>
@@ -131,6 +129,8 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/rime/squirrel">rime/squirrel</a> — 【鼠鬚管】Rime for macOS</p>
 ## TeX
 
+<p><a href="https://github.com/tigerdyger/QM-QC-Study-Notes">tigerdyger/QM-QC-Study-Notes</a> — 量子力学与量子计算的中文精读笔记、推导、习题订正和学习进度</p>
+<p><a href="https://github.com/tigerdyger/NTU-CCDS-Courses">tigerdyger/NTU-CCDS-Courses</a> — 南洋理工大学 CCDS 六门课程的 LaTeX 学习笔记、例题与作业索引</p>
 <p><a href="https://github.com/gulucaptain/Best-Paper-Writing-Skill">gulucaptain/Best-Paper-Writing-Skill</a> — [Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</p>
 ## TypeScript
 
@@ -154,11 +154,12 @@ No qualifying public events in this snapshot / 当前窗口内暂无符合条件
 
 ## Repository contributors / 仓库贡献者
 
-Public GitHub contributor attribution for AdsMind and CatDT; commit attribution is not paper authorship, collaboration status or endorsement. Bots excluded; at most 100 records per repository.
+Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per repository, excluding bots.
 
-<a href="https://github.com/NagatoBigSeven"><img src="https://avatars.githubusercontent.com/u/174092780?v=4" width="48" height="48" alt="NagatoBigSeven" /></a> NagatoBigSeven · NagatoBigSeven/AdsMind<br />
-<a href="https://github.com/sherrylixuecheng"><img src="https://avatars.githubusercontent.com/u/30811509?v=4" width="48" height="48" alt="sherrylixuecheng" /></a> sherrylixuecheng · NagatoBigSeven/AdsMind<br />
+<a href="https://github.com/cynthiamisstai"><img src="https://avatars.githubusercontent.com/u/298107066?v=4" width="48" height="48" alt="cynthiamisstai" /></a> cynthiamisstai · AI4QC/ChemTriage<br />
+<a href="https://github.com/NagatoBigSeven"><img src="https://avatars.githubusercontent.com/u/174092780?v=4" width="48" height="48" alt="NagatoBigSeven" /></a> NagatoBigSeven · AI4QC/AdsMind, AI4QC/ChemTriage<br />
+<a href="https://github.com/sherrylixuecheng"><img src="https://avatars.githubusercontent.com/u/30811509?v=4" width="48" height="48" alt="sherrylixuecheng" /></a> sherrylixuecheng · AI4QC/AdsMind, AI4QC/ChemTriage<br />
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-13T13:29:20.348252+00:00 · UTC.
+Snapshot: 2026-12-14T08:35:32.081482+00:00 · UTC.

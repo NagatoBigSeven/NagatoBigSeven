@@ -1,6 +1,30 @@
 {
   "stars": [
     {
+      "name": "ai4chemclub/ai4chemclub.github.io",
+      "url": "https://github.com/ai4chemclub/ai4chemclub.github.io",
+      "language": "CSS",
+      "description": "AI for Chemistry Club at HKUST — a student-led academic community exploring AI, chemistry and related AI for Science fields."
+    },
+    {
+      "name": "tigerdyger/PaiNN-former-MLFF",
+      "url": "https://github.com/tigerdyger/PaiNN-former-MLFF",
+      "language": "Python",
+      "description": "Hybrid PaiNN-Transformer machine learning force field for metal nanoclusters, with LASP-style data parsing, training, evaluation, and prediction export tools."
+    },
+    {
+      "name": "tigerdyger/QM-QC-Study-Notes",
+      "url": "https://github.com/tigerdyger/QM-QC-Study-Notes",
+      "language": "TeX",
+      "description": "量子力学与量子计算的中文精读笔记、推导、习题订正和学习进度"
+    },
+    {
+      "name": "tigerdyger/NTU-CCDS-Courses",
+      "url": "https://github.com/tigerdyger/NTU-CCDS-Courses",
+      "language": "TeX",
+      "description": "南洋理工大学 CCDS 六门课程的 LaTeX 学习笔记、例题与作业索引"
+    },
+    {
       "name": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "language": "TypeScript",
@@ -346,7 +370,7 @@
       "name": "MrGeDiao/shuorenhua",
       "url": "https://github.com/MrGeDiao/shuorenhua",
       "language": "Python",
-      "description": "说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts."
+      "description": "说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English."
     },
     {
       "name": "Fei-Away/Codex-Dream-Skin",
@@ -575,40 +599,25 @@
       "url": "https://github.com/NagatoBigSeven/NagatoBigSeven.github.io",
       "language": "JavaScript",
       "description": "My academic homepage."
-    },
-    {
-      "name": "AI4QC/AdsMind",
-      "url": "https://github.com/AI4QC/AdsMind",
-      "language": "Jupyter Notebook",
-      "description": "A Physics-Grounded Agent for Self-Correcting Adsorption Configuration Discovery on Heterogeneous Catalyst Surfaces"
-    },
-    {
-      "name": "NagatoBigSeven/Agent-and-Wolf",
-      "url": "https://github.com/NagatoBigSeven/Agent-and-Wolf",
-      "language": "Python",
-      "description": "An ReAct agent that role-plays as the heroine \"Wise Wolf\" Holo of Isuna Hasekura‘s light novel Spice and Wolf"
-    },
-    {
-      "name": "NagatoBigSeven/Nagato-no-Quantum-Information-Notes",
-      "url": "https://github.com/NagatoBigSeven/Nagato-no-Quantum-Information-Notes",
-      "language": "Other",
-      "description": "Nagato's Markdown notes of HKUST course PHYS1007 - Quantum Information for Everyone taught by Prof. Shilin Huang in Spring Semester 2024-25, with formulas rendered in LaTex. Simplified Chinese version only. Use Obsidian to open."
-    },
-    {
-      "name": "NeuroDong/Ai-Review",
-      "url": "https://github.com/NeuroDong/Ai-Review",
-      "language": "Other",
-      "description": "Large model-assisted paper review"
     }
   ],
   "events": [],
   "people": [
     {
+      "login": "cynthiamisstai",
+      "url": "https://github.com/cynthiamisstai",
+      "avatar": "https://avatars.githubusercontent.com/u/298107066?v=4",
+      "repos": [
+        "AI4QC/ChemTriage"
+      ]
+    },
+    {
       "login": "NagatoBigSeven",
       "url": "https://github.com/NagatoBigSeven",
       "avatar": "https://avatars.githubusercontent.com/u/174092780?v=4",
       "repos": [
-        "NagatoBigSeven/AdsMind"
+        "AI4QC/AdsMind",
+        "AI4QC/ChemTriage"
       ]
     },
     {
@@ -616,7 +625,8 @@
       "url": "https://github.com/sherrylixuecheng",
       "avatar": "https://avatars.githubusercontent.com/u/30811509?v=4",
       "repos": [
-        "NagatoBigSeven/AdsMind"
+        "AI4QC/AdsMind",
+        "AI4QC/ChemTriage"
       ]
     },
     {
