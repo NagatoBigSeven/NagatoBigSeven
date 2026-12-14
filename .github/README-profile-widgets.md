@@ -2,8 +2,8 @@
 
 ## Research showcase artwork
 
-`build_showcase.py` generates bilingual problem/method/result cards, five
-evidence-backed milestones, an original developer vignette and conceptual
+`build_showcase.py` generates bilingual problem/method/result cards,
+research milestones, an original developer vignette and conceptual
 AdsMind workflow GIFs. It runs locally on Windows with Pillow and system fonts;
 it does not fetch data or publish anything. README `picture` sources select
 stacked artwork at 600px or less, and static story artwork when reduced motion
@@ -74,7 +74,7 @@ Collection widgets:
 - At most five PR/release events, one per repository, from the latest 100 public
   events. Exclude profile automation, bots, unmerged closures and prereleases.
   This bounded event feed is not lifetime contribution statistics.
-- Contributor portraits are GitHub commit-attributed users in AdsMind/CatDT,
+- Contributor portraits are GitHub commit-attributed users in AdsMind, ChemTriage and CatDT,
   up to 100 per repository. Attribution does not imply paper authorship.
 - Source failure retains each previous successful dataset and labels it stale.
 - New SVG cards have a dark color-scheme variant; approved artwork is unchanged.
@@ -87,7 +87,7 @@ Curated research showroom and chemistry blog bookshelf:
   It contains confirmed blog ownership, article titles/dates, project links and
   immutable repository references. This is a curated archive, not a live feed.
 - Run `python .github/scripts/build_showroom.py` to regenerate showroom SVGs,
-  project showcase cards, individual clickable book covers, and the
+  research focus and project cards, individual clickable book covers, and the
   `SHOWROOM` / `BLOG-BOOKSHELF` / `VISUAL-NAV` blocks. This does not modify paper
   or quote blocks. The first project story image is replaced by the showcase;
   existing workflow illustrations, results and animations remain available.

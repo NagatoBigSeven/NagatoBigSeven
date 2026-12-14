@@ -22,6 +22,11 @@ import urllib.request
 REPO = 'NagatoBigSeven/NagatoBigSeven'
 BRANCH = 'profile-live'
 ROOT = Path(__file__).resolve().parents[2]
+SHOWROOM = json.loads((ROOT / '.github/profile-showroom.json').read_text(encoding='utf-8'))
+RESEARCH_REPOS = {
+    project['name']: project['code'].removeprefix('https://github.com/')
+    for project in SHOWROOM['projects'] if project.get('anchor')
+}
 PURPLE, CREAM, INK = '#A4ABD6', '#ECE9E0', '#353247'
 
 
@@ -175,16 +180,17 @@ def progress(now, language):
 
 def updates(releases, language, now):
     cn = language == 'cn'
-    result = shell('Research & releases', 366)
+    events = list(reversed(SHOWROOM['milestones']))
+    footer_y = max(73 + 50 * len(events), 73 + 121 * len(releases))
+    result = shell('Research & releases', footer_y + 20)
     result += txt(24, 34, '研究动态' if cn else 'Research updates', 22, weight=600)
     result += txt(402, 34, '项目发布' if cn else 'Project releases', 22, weight=600)
-    result += f'<path d="M380 24V325" stroke="{PURPLE}"/>'
-    events = [('2026-07-09', 'CatDT v2'), ('2026-06-17', 'AdsMind v1'), ('2026-06-03', 'CatDT v1'), ('2026-05-04', 'LLM Hackathon report')]
-    for index, (date, label) in enumerate(events):
-        y = 73 + index*56
-        result += txt(24, y, date, 14) + txt(24, y+23, label, 19, weight=600)
+    result += f'<path d="M380 24V{footer_y - 22}" stroke="{PURPLE}"/>'
+    for index, event in enumerate(events):
+        y = 73 + index * 50
+        result += txt(24, y, event['date'], 14) + txt(24, y + 23, event[language], 19, weight=600)
     for index, (name, release) in enumerate(releases):
-        y = 73 + index*129
+        y = 73 + index * 121
         result += txt(402, y, name, 21, weight=600)
         if release:
             tag = release['tag_name']
@@ -197,7 +203,7 @@ def updates(releases, language, now):
         else:
             result += txt(402, y+28, '尚无正式 GitHub Release' if cn else 'No published GitHub release', 17)
             result += txt(402, y+51, '源代码已公开' if cn else 'Source code is public', 14)
-    result += txt(24, 346, f'GitHub releases checked {now:%Y-%m-%d} UTC · summaries from release notes' if not cn else f'GitHub 发布核查：{now:%Y-%m-%d} UTC · 摘要来自原始发布说明', 14)
+    result += txt(24, footer_y, f'GitHub releases checked {now:%Y-%m-%d} UTC · summaries from release notes' if not cn else f'GitHub 发布核查：{now:%Y-%m-%d} UTC · 摘要来自原始发布说明', 14)
     return result + '</svg>'
 
 
@@ -282,14 +288,14 @@ def main():
             break
         page += 1
     releases = []
-    for repository in ['NagatoBigSeven/AdsMind', 'AI4QC/catdt-gs']:
+    for name, repository in RESEARCH_REPOS.items():
         try:
             release = api('repos/'+repository+'/releases/latest')
         except urllib.error.HTTPError as error:
             if error.code != 404:
                 raise
             release = None
-        releases.append((repository.split('/')[-1], release))
+        releases.append((name, release))
     user = api('users/NagatoBigSeven')
     repositories, page = [], 1
     while True:

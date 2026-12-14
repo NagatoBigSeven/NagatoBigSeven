@@ -41,7 +41,7 @@ def meaningful(events):
 
 def contributors():
     people = {}
-    for repo in ('NagatoBigSeven/AdsMind', 'AI4QC/catdt-gs'):
+    for repo in p.RESEARCH_REPOS.values():
         for person in p.api(f'repos/{repo}/contributors?per_page=100'):
             if person.get('type') != 'User':
                 continue
@@ -82,7 +82,7 @@ def directory(stars, events, people):
     if not events:
         lines += ['No qualifying public events in this snapshot / 当前窗口内暂无符合条件的公开事件。']
     lines += ['', '## Repository contributors / 仓库贡献者', '',
-        'Public GitHub contributor attribution for AdsMind and CatDT; commit attribution is not paper authorship, collaboration status or endorsement. Bots excluded; at most 100 records per repository.', '']
+        'Public GitHub commits to ' + ', '.join(p.RESEARCH_REPOS) + '. Up to 100 contributors per repository, excluding bots.', '']
     for x in people:
         lines += [f'<a href="{html.escape(x["url"], quote=True)}"><img src="{html.escape(x["avatar"], quote=True)}" width="48" height="48" alt="{html.escape(x["login"], quote=True)}" /></a> {html.escape(x["login"])} · '+', '.join(x['repos'])+'<br />']
     return '\n'.join(lines)+'\n'

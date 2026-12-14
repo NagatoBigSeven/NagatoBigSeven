@@ -53,7 +53,7 @@ class ProfileTests(unittest.TestCase):
         for content in files.values():
             ET.fromstring(content)
         self.assertIn('No published GitHub release', files['updates-en.svg'])
-        for version in ['CatDT v1', 'CatDT v2', 'AdsMind v1']:
+        for version in ['CatDT v1', 'CatDT v2', 'AdsMind v1', 'ChemTriage v1', 'AdsMind v2']:
             self.assertIn(version, files['updates-en.svg'])
 
     def test_cloud_packing_long_unicode_has_no_overlap(self):

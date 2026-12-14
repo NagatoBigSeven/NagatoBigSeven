@@ -9,11 +9,14 @@
 <div align="center">
 
 <p>
-<a href="https://komarev.com/ghpvc/?username=NagatoBigSeven&amp;style=flat-square&amp;color=A4ABD6&amp;label=Profile%20Views" title="Profile views snapshot (2026-10-07); click for current counter"><img src="./assets/badges/views-snapshot.svg" height="20" alt="Profile views snapshot: 78 on 2026-10-07" /></a> <a href="#-research-experience" title="Explore current research"><img src="https://img.shields.io/badge/Status-Running_DFT_%E2%9A%9B%EF%B8%8F-2ea44f?style=flat-square" height="20" alt="Status" /></a> <a href="https://github.com/NagatoBigSeven?tab=followers" title="View GitHub followers"><img src="https://img.shields.io/github/followers/NagatoBigSeven?label=Followers&amp;style=flat-square&amp;color=blue&amp;logo=github&amp;logoColor=white" height="20" alt="GitHub Followers" /></a> <a href="https://scholar.google.com/citations?user=2yrrFZkAAAAJ" title="Google Scholar"><img src="./assets/badges/scholar-en.svg" height="20" alt="Google Scholar" /></a> <a href="https://orcid.org/0009-0003-7179-3175" title="ORCID"><img src="./assets/badges/orcid.svg" height="20" alt="ORCID" /></a>
-</p>
-
-<p>
-<a href="https://nagatobigseven.github.io/" title="Website"><img src="./assets/badges/website-en.svg" height="20" alt="Website" /></a> <a href="https://www.linkedin.com/in/zongmin-zhang/" title="LinkedIn"><img src="./assets/badges/linkedin-en.svg" height="20" alt="LinkedIn" /></a> <a href="https://x.com/zongmin_zhang" title="Twitter"><img src="./assets/badges/x.svg" height="20" alt="Twitter" /></a> <a href="https://openreview.net/profile?id=~Zongmin_Zhang2" title="OpenReview"><img src="./assets/badges/openreview-en.svg" height="20" alt="OpenReview" /></a> <a href="mailto:zzmhkust@gmail.com" title="Email"><img src="./assets/badges/email-en.svg" height="20" alt="Email" /></a> <a href="./Zongmin_Zhang_CV.pdf" title="Resume"><img src="./assets/badges/resume-en.svg" height="20" alt="Resume" /></a>
+<a href="https://nagatobigseven.github.io/" title="Website"><img src="./assets/badges/website-en.svg" height="20" alt="Website" /></a>
+<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261214-1" title="Resume"><img src="./assets/badges/resume-en.svg" height="20" alt="Resume" /></a>
+<a href="https://scholar.google.com/citations?user=2yrrFZkAAAAJ" title="Google Scholar"><img src="./assets/badges/scholar-en.svg" height="20" alt="Google Scholar" /></a>
+<a href="https://orcid.org/0009-0003-7179-3175" title="ORCID"><img src="./assets/badges/orcid.svg" height="20" alt="ORCID" /></a>
+<a href="https://openreview.net/profile?id=~Zongmin_Zhang2" title="OpenReview"><img src="./assets/badges/openreview-en.svg" height="20" alt="OpenReview" /></a>
+<a href="mailto:zzmhkust@gmail.com" title="Email"><img src="./assets/badges/email-en.svg" height="20" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/zongmin-zhang/" title="LinkedIn"><img src="./assets/badges/linkedin-en.svg" height="20" alt="LinkedIn" /></a>
+<a href="https://x.com/zongmin_zhang" title="X"><img src="./assets/badges/x.svg" height="20" alt="X" /></a>
 </p>
 
 </div>
@@ -23,29 +26,29 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=18&pause=1000&color=A4ABD6&center=true&vCenter=true&width=650&lines=HKUST+Computer+Science+%2B+Chemistry+%7C+CGA+3.999%2F4.3;AI+for+Science+%C2%B7+AI+for+Chemistry+%C2%B7+AutoResearch;Multi-Agent+Systems+%C2%B7+LLM+%C2%B7+Embodied+AI;NeurIPS+%26+ICML+AI4S+Workshop+Reviewer">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=18&pause=1000&color=353247&center=true&vCenter=true&width=650&lines=HKUST+Computer+Science+%2B+Chemistry+%7C+CGA+3.999%2F4.3;AI+for+Science+%C2%B7+AI+for+Chemistry+%C2%B7+AutoResearch;Multi-Agent+Systems+%C2%B7+LLM+%C2%B7+Embodied+AI;NeurIPS+%26+ICML+AI4S+Workshop+Reviewer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=18&pause=1000&color=353247&center=true&vCenter=true&width=650&lines=HKUST+Computer+Science+%2B+Chemistry+%7C+CGA+3.999%2F4.3;AI+for+Science+%C2%B7+AI+for+Chemistry+%C2%B7+AutoResearch;Multi-Agent+Systems+%C2%B7+LLM+%C2%B7+Embodied+AI;NeurIPS+%26+ICML+AI4S+Workshop+Reviewer" alt="HKUST Computer Science and Chemistry · AI for Science" />
   </picture>
 </div>
 
 <p align="center">
-  <a href="#-featured-work--open-source" title="Explore current research">
-    <img src="./assets/research-focus-en.svg" width="100%" alt="Current research: AdsMind, CatDT, and multi-agent laboratory safety" />
+  <a href="#featured-work" title="Explore current research">
+    <picture><source media="(max-width: 600px)" srcset="./assets/research-focus-en-mobile.svg" /><img src="./assets/research-focus-en.svg" width="100%" alt="AdsMind checks adsorption geometries, ChemTriage reviews synthesis plans, and CatDT models working catalysts." /></picture>
   </a>
 </p>
 
-<p align="center"><a href="#adsmind">AdsMind</a> · <a href="#catdt">CatDT</a> · <a href="#-research-experience">Laboratory safety</a></p>
+<p align="center"><a href="#adsmind">AdsMind</a> · <a href="#chemtriage">ChemTriage</a> · <a href="#catdt">CatDT</a> · <a href="#publications">All papers</a> · <a href="#research-entry-points">Code &amp; data</a></p>
 
 
-<p align="center"><a href="#character-cabinet"><img src="./assets/nagato-floating.svg" width="64" height="64" alt="Approved Nagato icon; jump to the character cabinet" /></a></p>
+<p align="center"><a href="#character-cabinet"><img src="./assets/nagato-floating.svg" width="64" height="64" alt="Open the character cabinet" /></a></p>
 
 <p align="center"><a href="#research-milestones">Research milestones</a> · <a href="#character-cabinet">Character cabinet</a> · <a href="#developer-easter-egg">Developer vignette</a></p>
 
 <!-- VISUAL-NAV:START -->
-<p align="center"><a href="#-featured-work--open-source"><img src="./assets/nav-1-en.svg" width="160" alt="01 · Research" /></a>
-<a href="#-study-notes"><img src="./assets/nav-2-en.svg" width="160" alt="02 · Notes" /></a>
-<a href="#-chemistry-blog-bookshelf"><img src="./assets/nav-3-en.svg" width="160" alt="03 · Blog" /></a>
-<a href="#-geek-after-hours"><img src="./assets/nav-4-en.svg" width="160" alt="04 · After hours" /></a>
-<a href="#-character-cabinet"><img src="./assets/nav-5-en.svg" width="160" alt="05 · Nagato" /></a></p>
+<p align="center"><a href="#featured-work"><img src="./assets/nav-1-en.svg" width="160" alt="01 · Research" /></a>
+<a href="#study-notes"><img src="./assets/nav-2-en.svg" width="160" alt="02 · Notes" /></a>
+<a href="#blog-bookshelf"><img src="./assets/nav-3-en.svg" width="160" alt="03 · Blog" /></a>
+<a href="#geek-after-hours"><img src="./assets/nav-4-en.svg" width="160" alt="04 · After hours" /></a>
+<a href="#character-cabinet"><img src="./assets/nav-5-en.svg" width="160" alt="05 · Nagato" /></a></p>
 <!-- VISUAL-NAV:END -->
 
 ---
@@ -54,43 +57,47 @@
 <summary><b>📑 Table of Contents (Click to expand)</b></summary>
 <br>
 
-- [👨‍💻 About Me](#%E2%80%8D-about-me)
-- [✨ Featured Work & Open Source](#-featured-work--open-source)
-- [📄 Publications & Preprints](#-publications--preprints)
-- [🔭 Research Experience](#-research-experience)
-- [🎓 Education](#-education)
-- [💼 Industry & Community Leadership](#-industry--community-leadership)
-- [🛠️ Technical Skills](#️-technical-skills)
+- [👨‍💻 About Me](#about-me)
+- [✨ Featured Work & Open Source](#featured-work)
+- [📄 Publications & Preprints](#publications)
+- [🔭 Research Experience](#research-experience)
+- [🎓 Education](#education)
+- [💼 Industry & Community Leadership](#industry)
+- [🛠️ Technical Skills](#technical-skills)
 - [📚 Study Notes](#study-notes)
 - [🎮 Geek After Hours](#geek-after-hours)
 - [☁️ Community Research Cloud](#community-cloud)
-- [📈 GitHub Analytics](#-github-analytics)
+- [📈 GitHub Analytics](#github-analytics)
 
 </details>
 
 ---
 
+<a id="about-me"></a>
+
 ## 👨‍💻 About Me
 
-<img align="right" width="30%" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExc29lOG5mMTlscHNmZjI3aDhkbzRxdHlmbjVxa3l2YWJmZTljOTBvMCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Science and AI GIF">
+I’m a final-year computer science undergraduate with a chemistry minor at **HKUST**. I work with **Prof. Lixue Cheng** in the AI4PhysSci Lab. My semester project at **EPFL** with Prof. Philippe Schwaller and Dr. Edvin Fako grew into [AdsMind](#adsmind).
 
-I am an undergraduate at **The Hong Kong University of Science and Technology (HKUST)**, majoring in Computer Science with a minor in Chemistry. I was an exchange student at **EPFL, Switzerland** and took virtual coursework at **SJTU**. My research lies at the intersection of **AI and the physical sciences (AI4Science)** — building multi-agent systems that autonomously discover and validate catalytic materials.
+One result got me interested in how AI checks its work. A simulation can assign a low energy to a molecule that has already broken apart. I study how chemical evidence can catch mistakes like this, from [catalyst models](#catdt) to [synthesis plans](#chemtriage).
 
-As the **Co-Founder & Vice President of the HKUST AI for Chemistry Club**, I am deeply passionate about bridging the gap between computer science algorithms and wet-lab chemical intuition, fostering a community of interdisciplinary innovators.
+I co-founded the **HKUST AI for Chemistry Club** and serve as vice president. I also mentor chemistry and computer science undergraduates and teach programming at HKUST.
 
-- 🔬 **Research:** Multi-Agent Systems for autonomous catalyst discovery, LLM-driven scientific workflows, Embodied AI for lab safety.
 <details>
 <summary><b>🏅 Honors, service &amp; languages</b></summary>
 
-- 🏆 **Honors:** HKUST SENG Dean's List ×5 · HKSAR Government Scholarship Fund — Scholarship for Outstanding Performance ×3 · Hong Kong, China-APEC Scholarship ×3.
-- 🏅 **Competition Awards:** Finalist Award (Team Category), HKUST GenAI Hackathon Competition on a Putonghua Web Tool · First Prize (Theory Track), 5th National University Students' Data Analysis Popular Science Knowledge Competition Series.
-- 📝 **Service:** Reviewer for *MLST (IOP)*, *NeurIPS'26 AI4S Workshop*, *ICML'26 AI4S Workshop*.
-- 🌏 **Languages:** Mandarin (native) · English (professional) · Japanese (approximately JLPT N3 level) · French (CEFR A1) · Cantonese (basic).
-- ⚡ **Off-duty:** 5 human languages, 7 programming languages, and occasionally building games in Godot & Unity.
+- **Academic honors.** HKUST School of Engineering Dean’s List for four consecutive regular terms, Fall 2023 through Spring 2025.
+- **Scholarships.** HKSAR Government Scholarship for Outstanding Performance and Hong Kong, China–APEC Scholarship, each held for three years (2024/25–2026/27). Bronze Award, 2026 Tai Shan Student Scholarship.
+- **Research funding.** Prof. Lixue Cheng and I received an HKUST UROP Support Grant of HK$24,375 for our work on AI-assisted synthesis review.
+- **Reviewing.** IOP Trusted Reviewer. I review for *Machine Learning: Science and Technology* and *Machine Learning: Engineering*. I also reviewed for the AI for Science workshops at ICML and NeurIPS 2026.
+- **Community.** Outstanding Volunteer Award, Hong Kong Tsingtao Association (HKQDA), 2026. I help students from Qingdao prepare for university life in Hong Kong.
+- **Competitions.** Team leader of [PSC-Copilot](https://github.com/Nine-Three-Cattery/PSC-Copilot), a finalist at HKUST’s GenAI Hackathon. First Prize in the Theory Track of the 5th National University Students’ Data Analysis Popular Science Knowledge Competition.
+- **Languages.** Mandarin (native), English (full professional proficiency), Cantonese (limited working proficiency), Japanese (approximately JLPT N3) and French (CEFR A1).
+- **After hours.** I build games in Godot and Unity.
 
 </details>
 
-- 💬 **Let’s connect:** AI for Science, AI for Chemistry, AutoResearch, and open-source collaboration — [email me](mailto:zzmhkust@gmail.com).
+[Email me](mailto:zzmhkust@gmail.com) about research collaborations or [browse my academic website](https://nagatobigseven.github.io/).
 
 <br/>
 
@@ -99,7 +106,7 @@ As the **Co-Founder & Vice President of the HKUST AI for Chemistry Club**, I am 
 
 <p align="center"><img src="./assets/research-terminal-en.gif" width="100%" alt="Animated profile navigation, not a recorded experiment" /></p>
 
-[AdsMind](https://github.com/NagatoBigSeven/AdsMind) · [CatDT](https://github.com/AI4QC/catdt-gs) · [Study notes](#study-notes)
+[AdsMind](https://github.com/AI4QC/AdsMind) · [ChemTriage](https://github.com/AI4QC/ChemTriage) · [CatDT](https://github.com/AI4QC/catdt-gs) · [Study notes](#study-notes)
 
 </details>
 
@@ -110,19 +117,21 @@ As the **Co-Founder & Vice President of the HKUST AI for Chemistry Club**, I am 
 <details>
 <summary><b>🗓️ Recent research updates (click to expand)</b></summary>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/research-milestones-en-mobile.svg" /><img src="./assets/research-milestones-en.svg" width="100%" alt="Five verified milestones: merged PR, community report, CatDT v1, AdsMind v1, CatDT v2" /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/research-milestones-en-mobile.svg" /><img src="./assets/research-milestones-en.svg" width="100%" alt="Research milestones · Planner–Critic PR / Hackathon report / CatDT v1 / AdsMind v1 / CatDT v2 / ChemTriage v1 / AdsMind v2" /></picture></p>
 
-[2026-01-28 · Merged Planner–Critic PR](https://github.com/schwallergroup/llm_adsorbate/pull/1) · [2026-05-04 · Community report](https://arxiv.org/abs/2605.03205v1) · [2026-06-03 · CatDT v1](https://arxiv.org/abs/2606.05050v1) · [2026-06-17 · AdsMind v1](https://arxiv.org/abs/2606.19152v1) · [2026-07-09 · CatDT v2](https://arxiv.org/abs/2606.05050v2)
+[2026-01-28 · Planner–Critic PR](https://github.com/schwallergroup/llm_adsorbate/pull/1) · [2026-05-04 · Hackathon report](https://arxiv.org/abs/2605.03205v1) · [2026-06-03 · CatDT v1](https://arxiv.org/abs/2606.05050v1) · [2026-06-17 · AdsMind v1](https://arxiv.org/abs/2606.19152v1) · [2026-07-09 · CatDT v2](https://arxiv.org/abs/2606.05050v2) · [2026-11-27 · ChemTriage v1](https://arxiv.org/abs/2611.37553v1) · [2026-12-01 · AdsMind v2](https://arxiv.org/abs/2606.19152v2)
 
-**Public code:** [AdsMind](https://github.com/NagatoBigSeven/AdsMind) · [CatDT](https://github.com/AI4QC/catdt-gs)
+**Public code:** [AdsMind](https://github.com/AI4QC/AdsMind) · [ChemTriage](https://github.com/AI4QC/ChemTriage) · [CatDT](https://github.com/AI4QC/catdt-gs)
 
-**Project releases:** [AdsMind](https://github.com/NagatoBigSeven/AdsMind/releases) · [CatDT](https://github.com/AI4QC/catdt-gs/releases)
+**Project releases:** [AdsMind](https://github.com/AI4QC/AdsMind/releases) · [ChemTriage](https://github.com/AI4QC/ChemTriage/releases) · [CatDT](https://github.com/AI4QC/catdt-gs/releases)
 
-[📄 All publications](#-publications--preprints) · [🌐 Personal website](https://nagatobigseven.github.io/)
+[📄 All publications](#publications) · [🌐 Personal website](https://nagatobigseven.github.io/)
 
 </details>
 
 ---
+
+<a id="featured-work"></a>
 
 <p align="center"><img src="./assets/chapter-divider-1.svg" width="100%" alt="Chapter 01" /></p>
 
@@ -130,59 +139,74 @@ As the **Co-Founder & Vice President of the HKUST AI for Chemistry Club**, I am 
 
 <a id="adsmind"></a>
 
-### [AdsMind](https://github.com/NagatoBigSeven/AdsMind) 🚀
+### [AdsMind](https://github.com/AI4QC/AdsMind) 🚀
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-showcase-en-mobile.svg" /><img src="./assets/adsmind-showcase-en.svg" width="100%" alt="adsmind · reported results, public structure or schematic, and personal contribution" /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-showcase-en-mobile.svg" /><img src="./assets/adsmind-showcase-en.svg" width="100%" alt="AdsMind results and my work on the feedback loop" /></picture></p>
 
 <p>
-  <a href="https://arxiv.org/abs/2606.19152" title="Paper"><img src="./assets/badges/project-paper-en.svg" height="38" alt="Paper" /></a>
-  <a href="https://github.com/NagatoBigSeven/AdsMind" title="Code"><img src="./assets/badges/project-code-en.svg" height="38" alt="Code" /></a>
-  <a href="https://github.com/NagatoBigSeven/AdsMind/blob/main/docs/quickstart.md" title="Quick start"><img src="./assets/badges/project-quickstart-en.svg" height="38" alt="Quick start" /></a>
+  <a href="https://arxiv.org/abs/2606.19152v2" title="Paper"><img src="./assets/badges/project-paper-en.svg" height="38" alt="Paper" /></a>
+  <a href="https://github.com/AI4QC/AdsMind" title="Code"><img src="./assets/badges/project-code-en.svg" height="38" alt="Code" /></a>
+  <a href="https://github.com/AI4QC/AdsMind/blob/main/docs/quickstart.md" title="Quick start"><img src="./assets/badges/project-quickstart-en.svg" height="38" alt="Quick start" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/NagatoBigSeven/AdsMind">
+  <a href="https://github.com/AI4QC/AdsMind">
     <img src="./assets/adsmind-workflow.gif" width="100%" alt="AdsMind: adsorption proposals, force-field relaxation, and self-correcting physical feedback" />
   </a>
 </p>
 
-<details open>
+<details>
 <summary><b>🎞️ Animated research loop · workflow schematic · click to toggle</b></summary>
 
 <p align="center"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/adsmind-story-en-mobile.svg" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/adsmind-story-en.svg" /><source media="(max-width: 600px)" srcset="./assets/adsmind-loop-en-mobile.gif" /><img src="./assets/adsmind-loop-en.gif" width="100%" alt="Conceptual AdsMind loop: candidates, MLFF relaxation, constraint check, revision; not a recorded run" /></picture></p>
 
-A conceptual loop illustration; it does not depict a recorded run or measured timing.
+The animation follows an adsorption proposal through relaxation, verification and revision.
 
 </details>
 
-Finding stable adsorption configurations on heterogeneous catalyst surfaces has long been a laborious trial-and-error process. **AdsMind** automates this with a multi-agent closed loop: LLM agents propose candidate structures, a machine-learning force field relaxes them, and a physics-grounded verifier self-corrects errors — autonomous correction within the configured workflow.
+A low adsorption energy can look promising even when a simulation breaks the molecule apart. **AdsMind** checks connectivity and the binding site after relaxation, then returns those observations to the language model for its next proposal.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
 
-
-<a href="https://github.com/NagatoBigSeven/AdsMind/tree/main/datasets/samples" title="AdsMind sample structures"><img src="./assets/badges/examples-en.svg" height="20" alt="AdsMind sample structures" /></a>
-<a href="https://github.com/NagatoBigSeven/AdsMind/stargazers"><img src="https://img.shields.io/github/stars/NagatoBigSeven/AdsMind?style=flat-square&amp;label=Stars&amp;color=A4ABD6" height="20" alt="AdsMind GitHub stars" /></a>
+<a href="https://github.com/AI4QC/AdsMind/tree/main/datasets/samples" title="AdsMind sample structures"><img src="./assets/badges/examples-en.svg" height="20" alt="AdsMind sample structures" /></a>
+<a href="https://github.com/AI4QC/AdsMind/stargazers"><img src="https://img.shields.io/github/stars/AI4QC/AdsMind?style=flat-square&amp;label=Stars&amp;color=A4ABD6" height="20" alt="AdsMind GitHub stars" /></a>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2606.19152v1"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-story-en-mobile.svg" /><img src="./assets/adsmind-results-en.svg" width="100%" alt="AdsMind: AA20 100%; OCD-GMAE62 98.8%; approximately 14x fewer MLFF relaxations than heuristic enumeration" /></picture></a>
+  <a href="https://arxiv.org/abs/2606.19152v2"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-story-en-mobile.svg" /><img src="./assets/adsmind-results-en.svg" width="100%" alt="AdsMind: AA20 100%; OCD-GMAE62 98.8%; approximately 14x fewer MLFF relaxations than heuristic enumeration" /></picture></a>
 </p>
 
-[Reported preprint results and benchmark scope](https://arxiv.org/abs/2606.19152v1).
+[Read the revised preprint and benchmark results](https://arxiv.org/abs/2606.19152v2).
 
-**My contribution:** Led the closed-loop architecture development, built the benchmark framework, and conducted cross-backend evaluation. [Code history](https://github.com/NagatoBigSeven/AdsMind/commits/main/?author=NagatoBigSeven).
+I led development of the feedback loop, built the evaluation framework and compared four language models. [Code contributions](https://github.com/AI4QC/AdsMind/commits/main/?author=NagatoBigSeven).
 
-**Try it:** Start with the supplied catalyst slabs and an adsorbate SMILES; inspect the [run report, structure files, and rendered configuration (when available)](https://github.com/NagatoBigSeven/AdsMind/blob/main/docs/quickstart.md#outputs).
+Start with a [sample surface](https://github.com/AI4QC/AdsMind/tree/main/datasets/samples) and an adsorbate SMILES string, then inspect the [run report and relaxed structures](https://github.com/AI4QC/AdsMind/blob/main/docs/quickstart.md#outputs).
+
+<a id="chemtriage"></a>
+
+### [ChemTriage](https://github.com/AI4QC/ChemTriage) 🧪
+
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/chemtriage-showcase-en-mobile.svg" /><img src="./assets/chemtriage-showcase-en.svg" width="100%" alt="ChemTriage and GPT-5.6 Sol on 96 shared cases. Balanced accuracy was 70.8% and 59.4%, respectively." /></picture></p>
+
+<p>
+  <a href="https://arxiv.org/abs/2611.37553" title="Paper"><img src="./assets/badges/project-paper-en.svg" height="38" alt="Paper" /></a>
+  <a href="https://github.com/AI4QC/ChemTriage" title="Code"><img src="./assets/badges/project-code-en.svg" height="38" alt="Code" /></a>
+  <a href="https://github.com/AI4QC/ChemTriage#reproduce" title="Reproduce the evaluation"><img src="./assets/badges/project-quickstart-en.svg" height="38" alt="Reproduce the evaluation" /></a>
+</p>
+
+A synthesis plan can stay exactly the same while a single entry in a lab record changes the decision. **ChemTriage** checks each requirement against the available evidence. We compared three workflows on 102 cases based on 34 published syntheses.
+
+As first author, I implemented ChemTriage and ChemConsensus, ran the evaluations and analyzed where the systems disagreed. [Results and evaluation data](https://github.com/AI4QC/ChemTriage#main-results-held-out-r1).
 
 <a id="catdt"></a>
 
-### [CatDT](https://github.com/AI4QC/catdt-gs) 🧪
+### [CatDT](https://github.com/AI4QC/catdt-gs) ⚗️
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/catdt-showcase-en-mobile.svg" /><img src="./assets/catdt-showcase-en.svg" width="100%" alt="catdt · reported results, public structure or schematic, and personal contribution" /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/catdt-showcase-en-mobile.svg" /><img src="./assets/catdt-showcase-en.svg" width="100%" alt="CatDT barrier calculations across 600 catalyst surfaces" /></picture></p>
 
 <p>
-  <a href="https://arxiv.org/abs/2606.05050" title="Paper"><img src="./assets/badges/project-paper-en.svg" height="38" alt="Paper" /></a>
+  <a href="https://arxiv.org/abs/2606.05050v2" title="Paper"><img src="./assets/badges/project-paper-en.svg" height="38" alt="Paper" /></a>
   <a href="https://github.com/AI4QC/catdt-gs" title="Code"><img src="./assets/badges/project-code-en.svg" height="38" alt="Code" /></a>
   <a href="https://github.com/AI4QC/catdt-gs#quick-start" title="Quick start"><img src="./assets/badges/project-quickstart-en.svg" height="38" alt="Quick start" /></a>
 </p>
@@ -193,8 +217,7 @@ Finding stable adsorption configurations on heterogeneous catalyst surfaces has 
   </a>
 </p>
 
-A self-evolving multi-agent digital twin for autonomous heterogeneous catalyst discovery, coordinating surface reconstruction, reaction-pathway analysis, and microkinetics from a bulk crystal and a natural-language reaction description.
-
+**CatDT** starts from a bulk crystal and a reaction description. Its agents model the catalyst surface, trace possible reaction pathways and calculate how quickly those reactions proceed.
 
 
 <a href="https://github.com/AI4QC/catdt-gs/stargazers"><img src="https://img.shields.io/github/stars/AI4QC/catdt-gs?style=flat-square&amp;label=Stars&amp;color=A4ABD6" height="20" alt="catdt-gs GitHub stars" /></a>
@@ -203,9 +226,9 @@ A self-evolving multi-agent digital twin for autonomous heterogeneous catalyst d
   <a href="https://arxiv.org/abs/2606.05050v2"><picture><source media="(max-width: 600px)" srcset="./assets/catdt-story-en-mobile.svg" /><img src="./assets/catdt-results-en.svg" width="100%" alt="CatDT: memory-augmented reinforcement loop improves barrier-calculation success from 41% to 84% across 600 catalytic surfaces" /></picture></a>
 </p>
 
-[Reported preprint results and benchmark scope](https://arxiv.org/abs/2606.05050v2).
+[Read the paper and benchmarks](https://arxiv.org/abs/2606.05050v2).
 
-**My contribution:** Co-author and research contributor to CatDT — [paper authorship](https://arxiv.org/abs/2606.05050) · [system implementation](https://github.com/AI4QC/catdt-gs#agent-tool-architecture-how-it-actually-works).
+As second author, I built coding-agent baselines and ran ablations to study how chemistry-specific guidance affects the calculations an agent chooses. [Explore the implementation](https://github.com/AI4QC/catdt-gs).
 
 ### 🤝 Selected Open-Source Contributions
 
@@ -222,14 +245,16 @@ A self-evolving multi-agent digital twin for autonomous heterogeneous catalyst d
 
 ---
 
+<a id="publications"></a>
+
 ## 📄 Publications & Preprints
 
 <!-- PAPERS:START -->
 | # | Paper | Status |
 |:-:|:------|:------|
-| 1 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | Submitted · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
-| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Under review · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
-| 3 | **Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin** | Under review · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
+| 1 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | Preprint · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
+| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Resubmitted to *Machine Learning: Science and Technology* after moderate revision · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
+| 3 | **Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin** | Resubmitted to *Nature Communications* after major revision · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
 | 4 | **From Knowledge to Action:** Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry | [arXiv:2605.03205](https://arxiv.org/abs/2605.03205) |
 <!-- PAPERS:END -->
 
@@ -240,20 +265,21 @@ A self-evolving multi-agent digital twin for autonomous heterogeneous catalyst d
 
 | Project | Paper | Code | Data / examples | My work |
 |:--|:--|:--|:--|:--|
-| **AdsMind** | [arXiv](https://arxiv.org/abs/2606.19152) | [GitHub](https://github.com/NagatoBigSeven/AdsMind) | [Public directory](https://github.com/NagatoBigSeven/AdsMind/tree/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets) | [Project overview](#adsmind) |
+| **AdsMind** | [arXiv](https://arxiv.org/abs/2606.19152) | [GitHub](https://github.com/AI4QC/AdsMind) | [Public directory](https://github.com/AI4QC/AdsMind/tree/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets) | [Project overview](#adsmind) |
+| **ChemTriage** | [arXiv](https://arxiv.org/abs/2611.37553) | [GitHub](https://github.com/AI4QC/ChemTriage) | [Public directory](https://github.com/AI4QC/ChemTriage/tree/a8101bfb110d0fe81eba7d4b6dd4e1d0d8dd5225/data/scientific_safety/plan_benchmark_v1/source_bound/h3_publication) | [Project overview](#chemtriage) |
 | **CatDT** | [arXiv](https://arxiv.org/abs/2606.05050) | [GitHub](https://github.com/AI4QC/catdt-gs) | [Public directory](https://github.com/AI4QC/catdt-gs/tree/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output) | [Project overview](#catdt) |
-| **From Knowledge to Action** | [arXiv](https://arxiv.org/abs/2605.03205) | — | — | [Paper authors](https://arxiv.org/abs/2605.03205) |
+| **AdsKRK** | [arXiv](https://arxiv.org/abs/2605.03205) | [GitHub](https://github.com/schwallergroup/llm_adsorbate) | — | [Merged PR](https://github.com/schwallergroup/llm_adsorbate/pull/1) |
 
 <details>
 <summary><b>🔬 Public repository examples · click to open</b></summary>
 
-<a href="https://github.com/NagatoBigSeven/AdsMind/blob/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets/cmu20/09_Pt_111.xyz"><img src="./assets/pt111-example.svg" width="100%" alt="54 Pt atoms · repository coordinate projection" /></a>
+<a href="https://github.com/AI4QC/AdsMind/blob/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets/cmu20/09_Pt_111.xyz"><img src="./assets/pt111-example.svg" width="100%" alt="54 Pt atoms · repository coordinate projection" /></a>
 
-AdsMind: a projection of 54 committed Pt coordinates, showing a public input structure rather than a new optimization result. [Source](https://github.com/NagatoBigSeven/AdsMind/blob/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets/cmu20/09_Pt_111.xyz) · [XYZ](./assets/pt111-example.xyz)
+Projection of the 54 platinum atoms in the AdsMind input sample. [Source](https://github.com/AI4QC/AdsMind/blob/46f23e230c855c46b57f3dac7b4c2b252d5f45fd/datasets/cmu20/09_Pt_111.xyz) · [XYZ](./assets/pt111-example.xyz)
 
 <a href="https://github.com/AI4QC/catdt-gs/tree/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output/Cu111_CO"><img src="https://raw.githubusercontent.com/AI4QC/catdt-gs/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output/Cu111_CO/initial_structure.png" width="46%" alt="AdsorbDiff Cu111_CO · initial structure" /> <img src="https://raw.githubusercontent.com/AI4QC/catdt-gs/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output/Cu111_CO/diffused_structure.png" width="46%" alt="AdsorbDiff Cu111_CO · diffused structure" /></a>
 
-CatDT: committed AdsorbDiff module example images, showing the initial and diffused structures. These are not a new run or an end-to-end validation of CatDT. [Source](https://github.com/AI4QC/catdt-gs/tree/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output/Cu111_CO)
+CatDT’s AdsorbDiff example shows the initial structure on the left and the sampled structure on the right. [Source](https://github.com/AI4QC/catdt-gs/tree/d231612f42f7f3fe8a7ff4ec5df59b219ef0e8d9/deps/AdsorbDiff/output/Cu111_CO)
 
 </details>
 
@@ -266,25 +292,28 @@ CatDT: committed AdsorbDiff module example images, showing the initial and diffu
 <details>
 <summary><b>🖼️ Research visual gallery · papers & code</b></summary>
 
-<a href="https://arxiv.org/abs/2606.19152v1"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-story-en-mobile.svg" /><img src="./assets/adsmind-results-en.svg" width="100%" alt="AdsMind · preprint v1" /></picture></a>
+<a href="https://arxiv.org/abs/2606.19152v2"><picture><source media="(max-width: 600px)" srcset="./assets/adsmind-story-en-mobile.svg" /><img src="./assets/adsmind-results-en.svg" width="100%" alt="AdsMind · preprint v2" /></picture></a>
+
+<a href="https://arxiv.org/abs/2611.37553"><picture><source media="(max-width: 600px)" srcset="./assets/chemtriage-showcase-en-mobile.svg" /><img src="./assets/chemtriage-showcase-en.svg" width="100%" alt="ChemTriage · arXiv:2611.37553" /></picture></a>
 
 <a href="https://arxiv.org/abs/2606.05050v2"><picture><source media="(max-width: 600px)" srcset="./assets/catdt-story-en-mobile.svg" /><img src="./assets/catdt-results-en.svg" width="100%" alt="CatDT · preprint v2" /></picture></a>
 
-[AdsMind PDF](https://arxiv.org/pdf/2606.19152) · [Code](https://github.com/NagatoBigSeven/AdsMind) · [CatDT PDF](https://arxiv.org/pdf/2606.05050) · [Code](https://github.com/AI4QC/catdt-gs)
+[AdsMind PDF](https://arxiv.org/pdf/2606.19152v2) · [Code](https://github.com/AI4QC/AdsMind) · [ChemTriage PDF](https://arxiv.org/pdf/2611.37553) · [Code](https://github.com/AI4QC/ChemTriage) · [CatDT PDF](https://arxiv.org/pdf/2606.05050v2) · [Code](https://github.com/AI4QC/catdt-gs)
 
-Visual summaries of existing preprints; these are not conference posters or published book covers. Public talks, models and posters can be added when available.
 
 </details>
+
+<a id="research-experience"></a>
 
 ## 🔭 Research Experience
 
 <details>
-<summary><b>Final Year Project — HKUST (2026 – 2027 expected)</b></summary>
+<summary><b>Final Year Thesis — HKUST (Jun 2026 – present)</b></summary>
 
 > **Embodied Multi-Agent System for High-Stakes Environment Safety**
 > Advisors: Prof. Chaojian Li & Prof. Lixue Cheng
 >
-> The project aims to transfer autonomous driving architectures to edge-deployed labs, combining multi-agent reasoning, multimodal sensor fusion, and hardware-in-the-loop (HIL) control for laboratory safety.
+> I study how an automated laboratory can check the latest sensor readings before starting or continuing a physical action.
 </details>
 
 <details>
@@ -292,9 +321,9 @@ Visual summaries of existing preprints; these are not conference posters or publ
 
 > Supervisor: Prof. Lixue Cheng
 >
-> - Led the development of **AdsMind**: closed-loop architecture integrating generative agent proposals with machine-learning force-field (MLFF) relaxation feedback and self-correction, with DFT validation on representative systems.
-> - Built a systematic multi-agent benchmark for adsorption structure prediction across diverse catalyst surfaces.
-> - Contributed to **[CatDT](https://github.com/AI4QC/catdt-gs)**: self-evolving multi-agent digital-twin framework for autonomous heterogeneous catalyst discovery.
+> - Developed [AdsMind](#adsmind) with collaborators at EPFL and Asahi Kasei, and evaluated coding agents for [CatDT](#catdt).
+> - Implemented and evaluated [ChemTriage](#chemtriage), our study of how lab records affect decisions about synthesis plans.
+> - Mentored four undergraduate researchers across AI for medicinal chemistry and scientific model evaluation.
 </details>
 
 <details>
@@ -302,7 +331,7 @@ Visual summaries of existing preprints; these are not conference posters or publ
 
 > Supervisors: Prof. Philippe Schwaller & Dr. Edvin Fako
 >
-> Developed agentic simulation methods combining language-model reasoning with atomistic simulation backends. This semester project established the EPFL–HKUST collaboration that produced AdsMind.
+> I extended [AdsKRK](https://github.com/schwallergroup/llm_adsorbate/pull/1) with a planner and a critic to explore adsorption geometries. The semester project received 6/6.
 </details>
 
 <details>
@@ -314,31 +343,41 @@ Visual summaries of existing preprints; these are not conference posters or publ
 <details>
 <summary><b>UROP — HKUST, Prof. Raymond Chi-Wing Wong (06 – 12/2024)</b></summary>
 
-> Knowledge Discovery Over Database
+> Knowledge Discovery over Databases. I wrote a PyTorch cache for recurring item embeddings and tested a 1D convolutional autoencoder.
 </details>
 
 ---
+
+<a id="education"></a>
 
 ## 🎓 Education
 
 | Institution | Program | Period |
 |:------------|:--------|:-------|
-| **HKUST** | BEng Computer Science · Minor in Chemistry · CGA 3.999/4.3 | 09/2023 – present |
-| **EPFL**, Switzerland | Exchange, School of Computer and Communication Science | 09/2025 – 02/2026 |
-| **SJTU** (APRU Virtual) | MSE2602 Materials Chemistry | 02 – 06/2025 |
+| **HKUST** | BEng in Computer Science, minor in Chemistry · CGA 3.999/4.300 (top 2%) · Major CGA 4.028/4.300 | Sep 2023 – present |
+| **EPFL**, Switzerland | Exchange, School of Computer and Communication Sciences | Sep 2025 – Feb 2026 |
+| **SJTU** (APRU Virtual) | MSE2602 Materials Chemistry | Feb – Jun 2025 |
 
 ---
+
+<a id="industry"></a>
 
 ## 💼 Industry & Community Leadership
 
 | Role | Organization | Period |
 |:-----|:-------------|:-------|
-| Computer Vision Algorithm Intern | Sansen Well (Shanghai) Robotics Co., Ltd. | 06 – 08/2025 |
-| UGTA: COMP2011, CSE Programming Commons | HKUST | 2024 – 2026 |
-| **Co-Founder & Vice President** | **HKUST AI for Chemistry Club** | **09/2026 – present** |
-| Student Representative, SENG Mainland UG Recruitment | HKUST, Guangzhou | 06 – 07/2026 |
+| Computer Vision Algorithm Intern | Sansen Well (Shanghai) Robotics Co., Ltd. | Jun – Aug 2025 |
+| VR Developer Intern | Qingdao Virtual Reality Institute | Dec 2024 – Jan 2025 |
+| Frontend Developer Intern | Lucent Qingdao R&D Center | Aug 2024 |
+| Undergraduate Teaching Assistant | HKUST CSE Programming Commons | Fall 2024, Spring and Fall 2026 |
+| Undergraduate Teaching Assistant | HKUST COMP 2011, Programming with C++ | Spring 2025 |
+| Team Leader, [SciExchange](https://github.com/Nine-Three-Cattery/SciExchange) | Open Scientific Intelligence Hackathon | Oct 2026 |
+| **Co-Founder & Vice President** | **HKUST AI for Chemistry Club** | **Sep 2026 – present** |
+| Student Representative, SENG Mainland UG Recruitment | HKUST, Guangzhou | Jun – Jul 2026 |
 
 ---
+
+<a id="technical-skills"></a>
 
 ## 🛠️ Technical Skills
 
@@ -427,8 +466,6 @@ Visual summaries of existing preprints; these are not conference posters or publ
 
 ---
 
-<a id="study-notes"></a>
-
 
 ## 🧭 Open Source Shelf & Activity
 
@@ -448,7 +485,9 @@ Visual summaries of existing preprints; these are not conference posters or publ
 
 [🤝 Browse bookmarks, activity and repository contributors](https://github.com/NagatoBigSeven/NagatoBigSeven/blob/profile-live/collection.md)
 
-Bookmarks are grouped by repository language. Contributor attribution comes from public commits and does not imply paper authorship or endorsement. Activity covers the latest 100 public events.
+The collection groups bookmarks by language and links to public commits from AdsMind, ChemTriage and CatDT.
+
+<a id="study-notes"></a>
 
 <p align="center"><img src="./assets/chapter-divider-2.svg" width="100%" alt="Chapter 02" /></p>
 
@@ -482,7 +521,7 @@ Bookmarks are grouped by repository language. Contributor attribution comes from
 - [酸碱理论](https://www.cnblogs.com/luotei/p/15214931.html) · 2021-09-01
 - [氮族元素——磷](https://www.cnblogs.com/luotei/p/15193597.html) · 2021-08-28
 
-Selected Chinese study notes from 2021; the decorative covers are original artwork, not article thumbnails.
+Chemistry notes I wrote in Chinese in 2021.
 
 [Browse the blog archive](https://www.cnblogs.com/luotei)
 <!-- BLOG-BOOKSHELF:END -->
@@ -547,6 +586,8 @@ Each quarter retains its latest real-vote snapshot; example words are excluded. 
 
 ---
 
+<a id="github-analytics"></a>
+
 ## 📈 GitHub Analytics
 
 <p align="center"><a href="https://github.com/NagatoBigSeven"><img src="https://raw.githubusercontent.com/NagatoBigSeven/NagatoBigSeven/profile-live/metrics-en.svg" width="100%" alt="Daily public GitHub metrics: public repositories, non-fork repository stars, and followers; animated constellation" /></a></p>
@@ -594,7 +635,7 @@ Only public WakaTime records are used. Until connected, no hours are shown; the 
 
 ---
 
-<p align="center"><a href="#geek-after-hours"><img src="./assets/nagato-floating.svg" width="128" height="128" alt="Approved Nagato icon with gentle floating motion" /></a></p>
+<p align="center"><a href="#geek-after-hours"><img src="./assets/nagato-floating.svg" width="128" height="128" alt="Nagato icon" /></a></p>
 
 <a id="developer-easter-egg"></a>
 

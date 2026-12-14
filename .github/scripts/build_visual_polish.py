@@ -6,7 +6,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 from html import escape
 from pathlib import Path
-from build_showcase import DATES, text
+from build_showcase import FACTS, text, timeline
 from build_showroom import ROOT, svg
 
 
@@ -16,25 +16,6 @@ def divider(number):
             text(437,34,f'0{number}',19,'muted',True),
             '<circle cx="386" cy="27" r="3" fill="#C39B65"/><circle cx="514" cy="27" r="3" fill="#A83F55"/>']
     svg(f'chapter-divider-{number}.svg',900,54,f'Chapter {number}',body)
-
-
-def timeline(lang,mobile):
-    cn=lang=='cn';w,h=(420,660) if mobile else (900,350)
-    headings=['Planner–Critic PR','社区报告' if cn else 'Community report','CatDT v1','AdsMind v1','CatDT v2']
-    types=['上游 PR 已合并','预印本','首次提交','首次提交','修订预印本'] if cn else ['Merged upstream','Preprint','First submission','First submission','Revised preprint']
-    body=[text(28,42,'科研里程碑 · 从原型到预印本' if cn else 'RESEARCH SCROLL · prototype to preprint',22,bold=True)]
-    body+=['<rect x="16" y="64" width="868" height="205" rx="18" class="panel"/>','<rect x="12" y="64" width="14" height="205" rx="7" fill="#C39B65" opacity=".6"/>','<rect x="874" y="64" width="14" height="205" rx="7" fill="#C39B65" opacity=".6"/>','<path d="M55 146 H845" class="line" stroke-width="3"/>'] if not mobile else ['<rect x="20" y="65" width="380" height="510" rx="18" class="panel"/>','<path d="M44 92 V550" class="line" stroke-width="3"/>','<path d="M30 65 H390 M30 575 H390" stroke="#C39B65" stroke-width="5" stroke-linecap="round" opacity=".65"/>']
-    for i in range(5):
-        x,y=(44,110+i*95) if mobile else (80+i*180,146)
-        tx,ty=(70,y-8) if mobile else (x-42,110)
-        body += [f'<circle cx="{x}" cy="{y}" r="8" class="accent"/>',
-                 f'<circle cx="{x}" cy="{y}" r="14" class="line {"pulse" if i==4 else ""}" stroke-width="1.5"/>',
-                 text(tx,ty,DATES[i],17 if mobile else 14,'muted',True),
-                 text(tx,ty+30 if mobile else 188,headings[i],19 if mobile else 16,bold=True),
-                 text(tx,ty+55 if mobile else 216,types[i],16 if mobile else 14,'muted')]
-    body += [text(28,h-47,'UTC · 节点来源链接见下方' if cn else 'UTC dates · node source links below',16,'muted'),
-             text(28,h-22,'预印本版本与软件发布分开标注' if cn else 'Preprint versions are distinct from software releases',14,'muted')]
-    svg(f'research-milestones-{lang}{"-mobile" if mobile else ""}.svg',w,h,'Verified research milestones',body)
 
 
 def badges():
@@ -71,11 +52,14 @@ def chapters(lang):
         assert content.count(heading)==1
         if image+'\n\n'+heading not in content:content=content.replace(heading,image+'\n\n'+heading)
     # Keep individually clickable source links in chronological order.
-    old=r'\[2026-01-28 · (?:Merged Planner–Critic PR|[^\]]+)\]\(https://github.com/schwallergroup/llm_adsorbate/pull/1\).*?(?=\n\n)'
-    labels=['上游 Planner–Critic PR' if lang=='cn' else 'Merged Planner–Critic PR','社区报告' if lang=='cn' else 'Community report','CatDT v1','AdsMind v1','CatDT v2']
-    urls=['https://github.com/schwallergroup/llm_adsorbate/pull/1','https://arxiv.org/abs/2605.03205v1','https://arxiv.org/abs/2606.05050v1','https://arxiv.org/abs/2606.19152v1','https://arxiv.org/abs/2606.05050v2']
-    content,count=re.subn(old,lambda _: ' · '.join(f'[{date} · {label}]({url})' for date,label,url in zip(DATES,labels,urls)),content,flags=re.S)
-    assert count==1
+    events = FACTS['milestones']
+    links = ' · '.join(f"[{event['date']} · {event[lang]}]({event['url']})" for event in events)
+    title = '科研里程碑' if lang == 'cn' else 'Research milestones'
+    alt = title + ' · ' + ' / '.join(e[lang] for e in events)
+    chart = f'<p align="center"><picture><source media="(max-width: 600px)" srcset="./assets/research-milestones-{lang}-mobile.svg" /><img src="./assets/research-milestones-{lang}.svg" width="100%" alt="{alt}" /></picture></p>'
+    pattern = r'(?m)^<p [^\n]*?research-milestones-[^\n]*?</picture></p>\n\n\[\d{4}-\d{2}-\d{2} · [^\n]+'
+    content, count = re.subn(pattern, lambda _: chart + '\n\n' + links, content)
+    assert count == 1, f'Expected one research timeline in {p.name}, found {count}'
     p.write_text(content,encoding='utf-8')
 
 
@@ -84,5 +68,6 @@ if __name__=='__main__':
     for i in range(1,6):divider(i)
     badges()
     for lang in ['en','cn']:
-        for mobile in [False,True]:timeline(lang,mobile)
+        for mobile in [False, True]:
+            timeline(lang, mobile, render=svg)
         chapters(lang)

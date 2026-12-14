@@ -1,9 +1,11 @@
 """Build bilingual README artwork. Run locally with Pillow; no network inputs."""
+import json
 from pathlib import Path
 from html import escape
 from PIL import Image, ImageDraw, ImageFont
 
 ASSETS = Path(__file__).resolve().parents[2] / 'assets'
+FACTS = json.loads((ASSETS.parent / '.github/profile-showroom.json').read_text(encoding='utf-8'))
 FONT_DIR = Path('C:/Windows/Fonts')
 STYLE = '''<style>
 .bg{fill:#ECE9E0}.panel{fill:#fff}.ink{fill:#353247}.muted{fill:#514C63}
@@ -15,8 +17,9 @@ text{font-family:Segoe UI,Microsoft YaHei,Arial,sans-serif}
 </style>'''
 
 
-def text(x, y, value, size=20, cls='ink', bold=False):
-    return f'<text x="{x}" y="{y}" class="{cls}" font-size="{size}" font-weight="{700 if bold else 400}">{escape(value)}</text>'
+def text(x, y, value, size=20, cls='ink', bold=False, center=False):
+    anchor = ' text-anchor="middle"' if center else ''
+    return f'<text x="{x}" y="{y}"{anchor} class="{cls}" font-size="{size}" font-weight="{700 if bold else 400}">{escape(value)}</text>'
 
 
 def svg(name, w, h, title, body):
@@ -29,12 +32,12 @@ def svg(name, w, h, title, body):
 
 STORIES = {
  'adsmind': {
-  'en': [('PROBLEM', 'Where should it bind?', ['Many adsorption configurations.', 'Trial-and-error search is costly.']),
-         ('METHOD', 'Propose → relax → verify', ['LLM proposals + MLFF feedback.', 'Revise invalid configurations.']),
-         ('RESULT', '100% / 98.8%', ['AA20 / OCD-GMAE62 success.', '≈14× fewer MLFF relaxations.'])],
-  'cn': [('问题', '吸附物应放在哪里？', ['候选吸附构型多，', '反复试错的搜索成本高。']),
+  'en': [('PROBLEM', 'Where should it bind?', ['Many plausible binding sites.', 'Trial-and-error search is costly.']),
+         ('METHOD', 'Propose → relax → verify', ['LLM proposals, MLFF feedback.', 'Revise invalid configurations.']),
+         ('RESULT', '100% / 98.8%', ['AA20 / OCD-GMAE62 validity.', '≈14× fewer MLFF relaxations.'])],
+  'cn': [('问题', '吸附物应放在哪里？', ['候选吸附构型多，', '反复试错成本高。']),
          ('方法', '提议 → 松弛 → 验证', ['LLM 提议结合 MLFF 反馈，', '修正不符合约束的构型。']),
-         ('结果', '100% / 98.8%', ['AA20 / OCD-GMAE62 成功率，', '松弛预算：约为枚举法的 1/14。'])]},
+         ('结果', '100% / 98.8%', ['AA20 / OCD-GMAE62 有效率', '松弛次数约为枚举法的 1/14'])]},
  'catdt': {
   'en': [('PROBLEM', 'Connect the workflow', ['Surface, pathways, microkinetics:', 'coordinate scientific tools.']),
          ('METHOD', 'A multi-agent digital twin', ['Specialist agents + memory.', 'Learn from workflow feedback.']),
@@ -57,31 +60,41 @@ def story(project, lang, mobile):
         body += [text(x+16, y+108+j*27, line, 19 if mobile else 16, 'muted') for j, line in enumerate(lines)]
         if not mobile:
             body += [f'<path d="M{x+18} {y+176} H{x+pw-18}" class="line" stroke-width="2"/>']
-    foot = ('Preprint results · workflow success, not optimality' if lang == 'en' else '预印本报告结果 · 工作流成功率不等于全局最优')
+    foot = ('Search validity after structural checks' if lang == 'en' else '以结构检查判断搜索结果是否有效')
     if project == 'catdt':
         foot = 'Preprint v2 · memory-augmented reinforcement' if lang == 'en' else '预印本 v2 · 结合记忆的强化循环'
     body += [text(22, h-40, foot, 15 if mobile else 17, 'muted'),
-             text(22, h-16, 'arXiv:2606.19152v1' if project == 'adsmind' else 'arXiv:2606.05050v2', 15, 'muted')]
+             text(22, h-16, 'arXiv:2606.19152v2' if project == 'adsmind' else 'arXiv:2606.05050v2', 15, 'muted')]
     svg(f'{project}-story-{lang}{"-mobile" if mobile else ""}.svg', w, h, title, body)
 
 
-DATES = ['2026-01-28', '2026-05-04', '2026-06-03', '2026-06-17', '2026-07-09']
-def timeline(lang, mobile):
-    w, h = (420, 640) if mobile else (900, 400)
-    headings = ['Planner–Critic PR', 'Community report', 'CatDT v1', 'AdsMind v1', 'CatDT v2'] if lang == 'en' else ['Planner–Critic PR', '社区报告', 'CatDT v1', 'AdsMind v1', 'CatDT v2']
-    types = ['Merged upstream', 'Preprint', 'First submission', 'First submission', 'Revised preprint'] if lang == 'en' else ['上游 PR 已合并', '预印本', '首次提交', '首次提交', '修订预印本']
-    body = [text(24, 43, 'FROM PROTOTYPE TO PREPRINT' if lang == 'en' else '从原型贡献到科研预印本', 23, bold=True)]
-    body += [f'<path d="M40 95 V{h-90}" class="line" stroke-width="3"/>'] if mobile else ['<path d="M72 152 H828" class="line" stroke-width="3"/>']
-    for i in range(5):
-        x, y = (40, 100+i*98) if mobile else (72+i*184, 152)
-        body += [f'<circle cx="{x}" cy="{y}" r="10" class="accent"/>']
-        tx, ty = (68, y-5) if mobile else (max(22,x-46), y-33)
-        body += [text(tx, ty, DATES[i], 18 if mobile else 15, 'muted', True),
-                 text(tx, ty+29 if mobile else y+40, headings[i], 20 if mobile else 17, bold=True),
-                 text(tx, ty+55 if mobile else y+68, types[i], 17 if mobile else 15, 'muted')]
-    body += [text(24,h-48,'Submission dates in UTC · links below' if lang == 'en' else '提交日期按 UTC · 每个节点的证据链接见下方',16,'muted'),
-             text(24,h-22,'Preprint versions are not software releases' if lang == 'en' else '预印本版本与软件 Release 分开标注',16,'muted')]
-    svg(f'research-milestones-{lang}{"-mobile" if mobile else ""}.svg',w,h,'Verified research milestones',body)
+def timeline(lang, mobile, render=svg):
+    milestones = FACTS['milestones']
+    width, height = (420, 106 + 58 * len(milestones)) if mobile else (900, 280)
+    title = '科研里程碑' if lang == 'cn' else 'Research milestones'
+    body = [text(26, 41, title, 23, bold=True),
+            text(width-147, 40, '2026  /  UTC', 15, 'muted', True),
+            f'<rect x="16" y="60" width="{width-32}" height="{height-78}" rx="16" class="panel"/>']
+    if mobile:
+        body.append(f'<path d="M42 102 V{height-62}" class="line" stroke-width="2"/>')
+    else:
+        body.append('<path d="M110 160 H790" class="line" stroke-width="3"/>')
+    for i, event in enumerate(milestones):
+        if mobile:
+            x, y = 42, 102 + 58 * i
+            body += [text(66, y+6, event['date'], 17, 'muted'),
+                     text(186, y+7, event[lang], 19, bold=True)]
+        else:
+            x, y = 110 + round(680 * i / (len(milestones)-1)), 160
+            above = i % 2 == 0
+            title_y = 101 if above else 211
+            body += [f'<path d="M{x} {y} v{-23 if above else 23}" class="line" stroke-width="2"/>',
+                     text(x, title_y, event[lang], 18, bold=True, center=True),
+                     text(x, title_y+24, event['date'], 16, 'muted', center=True)]
+        body.append(f'<circle cx="{x}" cy="{y}" r="7" class="accent"/>')
+        if i == len(milestones) - 1:
+            body.append(f'<circle cx="{x}" cy="{y}" r="13" class="line pulse" stroke-width="2"/>')
+    render(f'research-milestones-{lang}{"-mobile" if mobile else ""}.svg', width, height, title, body)
 
 
 def comic(lang,mobile):
