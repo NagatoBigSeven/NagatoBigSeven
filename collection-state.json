@@ -1,6 +1,30 @@
 {
   "stars": [
     {
+      "name": "NanoBioML/nanozyme-kinetics-piml",
+      "url": "https://github.com/NanoBioML/nanozyme-kinetics-piml",
+      "language": "Python",
+      "description": ""
+    },
+    {
+      "name": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "language": "JavaScript",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "language": "Other",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
+    },
+    {
+      "name": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex."
+    },
+    {
       "name": "ai4chemclub/ai4chemclub.github.io",
       "url": "https://github.com/ai4chemclub/ai4chemclub.github.io",
       "language": "CSS",
@@ -575,30 +599,6 @@
       "url": "https://github.com/Fzhiyu1/improv-os",
       "language": "JavaScript",
       "description": "现编OS — 一台不预装任何软件的电脑，每个应用都是 AI 当场现编的 macOS 风格网页OS · An OS where every app is improvised by AI, live"
-    },
-    {
-      "name": "Nine-Three-Cattery/PSC-Copilot",
-      "url": "https://github.com/Nine-Three-Cattery/PSC-Copilot",
-      "language": "JavaScript",
-      "description": "GenAI Examiner for Cantonese-Speaking PSC Examinees"
-    },
-    {
-      "name": "usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery",
-      "url": "https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery",
-      "language": "Other",
-      "description": "[NeurIPS2025] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition"
-    },
-    {
-      "name": "Xin-Jiaqi/minimal-academic-homepage",
-      "url": "https://github.com/Xin-Jiaqi/minimal-academic-homepage",
-      "language": "HTML",
-      "description": "A minimal, responsive academic homepage template for GitHub Pages"
-    },
-    {
-      "name": "NagatoBigSeven/NagatoBigSeven.github.io",
-      "url": "https://github.com/NagatoBigSeven/NagatoBigSeven.github.io",
-      "language": "JavaScript",
-      "description": "My academic homepage."
     }
   ],
   "events": [],

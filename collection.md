@@ -16,6 +16,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/rime/weasel">rime/weasel</a> — 【小狼毫】Rime for Windows</p>
 ## CSS
 
+<p><a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> — Anti-AI-slop design skill for Claude Code, Cursor, and Codex.</p>
 <p><a href="https://github.com/ai4chemclub/ai4chemclub.github.io">ai4chemclub/ai4chemclub.github.io</a> — AI for Chemistry Club at HKUST — a student-led academic community exploring AI, chemistry and related AI for Science fields.</p>
 ## Dart
 
@@ -29,13 +30,13 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Hisn00w/ASu-skills">Hisn00w/ASu-skills</a> — 🚀面向求职与开发场景的实用 AI Skills 集合，支持简历优化、岗位投递、面试准备与开发提效。</p>
 <p><a href="https://github.com/JimLiu/science-skills">JimLiu/science-skills</a> — </p>
 <p><a href="https://github.com/abxxvrv/spacex-ppt-skill">abxxvrv/spacex-ppt-skill</a> — </p>
-<p><a href="https://github.com/Xin-Jiaqi/minimal-academic-homepage">Xin-Jiaqi/minimal-academic-homepage</a> — A minimal, responsive academic homepage template for GitHub Pages</p>
 ## Java
 
 <p><a href="https://github.com/freedom-introvert/biliSendCommAntifraud">freedom-introvert/biliSendCommAntifraud</a> — 哔哩发评反诈</p>
 <p><a href="https://github.com/pengliangAndroid/VirtualLocation">pengliangAndroid/VirtualLocation</a> — 免root虚拟定位</p>
 ## JavaScript
 
+<p><a href="https://github.com/heydamir/unslop">heydamir/unslop</a> — A Claude skill that turns vibecoded, AI-looking UI into a designed interface</p>
 <p><a href="https://github.com/RMvdesi/obsidian-prism">RMvdesi/obsidian-prism</a> — Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0)</p>
 <p><a href="https://github.com/jing1312/nature-figure-skill">jing1312/nature-figure-skill</a> — 追求每一张图的完美，支持直接修改图片，让每一张图都经得起审稿人的追问</p>
 <p><a href="https://github.com/c1overzz/dsh-bili-scroll">c1overzz/dsh-bili-scroll</a> — DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你</p>
@@ -46,8 +47,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/rmyndharis/antigravity-skills">rmyndharis/antigravity-skills</a> — A curated collection of Agent Skills for Google Antigravity</p>
 <p><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
 <p><a href="https://github.com/Fzhiyu1/improv-os">Fzhiyu1/improv-os</a> — 现编OS — 一台不预装任何软件的电脑，每个应用都是 AI 当场现编的 macOS 风格网页OS · An OS where every app is improvised by AI, live</p>
-<p><a href="https://github.com/Nine-Three-Cattery/PSC-Copilot">Nine-Three-Cattery/PSC-Copilot</a> — GenAI Examiner for Cantonese-Speaking PSC Examinees</p>
-<p><a href="https://github.com/NagatoBigSeven/NagatoBigSeven.github.io">NagatoBigSeven/NagatoBigSeven.github.io</a> — My academic homepage.</p>
 ## Kotlin
 
 <p><a href="https://github.com/antest1/GotoBrowser">antest1/GotoBrowser</a> — Android Browser for KanColle 2nd Phase (HTML5)</p>
@@ -57,6 +56,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/emilkowalski/skills">emilkowalski/skills</a> — Skills for Designers and Engineers.</p>
 ## Other
 
+<p><a href="https://github.com/VoltAgent/awesome-design-md">VoltAgent/awesome-design-md</a> — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.</p>
 <p><a href="https://github.com/AIScientists-Dev/academic-humanizer">AIScientists-Dev/academic-humanizer</a> — Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Code, Codex, and MorphMind.</p>
 <p><a href="https://github.com/NagatoBigSeven/NagatoBigSeven">NagatoBigSeven/NagatoBigSeven</a> — My GitHub Profile README.</p>
 <p><a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">abhisheknaiidu/awesome-github-profile-readme</a> — 😎 A curated list of awesome GitHub Profile which updates in real time </p>
@@ -65,7 +65,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/google-deepmind/synthidbio">google-deepmind/synthidbio</a> — SynthID Bio is a family of methods developed by Google DeepMind for embedding highly detectable yet function-preserving watermarks directly into AI-generated biological sequences and structures.</p>
 <p><a href="https://github.com/feiniaoyun/feiniaoyun">feiniaoyun/feiniaoyun</a> — </p>
 <p><a href="https://github.com/MiniMax-AI/MiniMax-M2">MiniMax-AI/MiniMax-M2</a> — MiniMax-M2, a model built for Max coding &amp; agentic workflows.</p>
-<p><a href="https://github.com/usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery">usail-hkust/Awesome-Foundation-Models-for-Scientific-Discovery</a> — [NeurIPS2025] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition</p>
 ## PHP
 
 <p><a href="https://github.com/ZainCheung/netease-cloud-api">ZainCheung/netease-cloud-api</a> — 网易云音乐升级API</p>
@@ -74,6 +73,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Kiterlin/anti-defensive-writing">Kiterlin/anti-defensive-writing</a> — Codex skill for removing defensive writing and strengthening prose.</p>
 ## Python
 
+<p><a href="https://github.com/NanoBioML/nanozyme-kinetics-piml">NanoBioML/nanozyme-kinetics-piml</a> — </p>
 <p><a href="https://github.com/tigerdyger/PaiNN-former-MLFF">tigerdyger/PaiNN-former-MLFF</a> — Hybrid PaiNN-Transformer machine learning force field for metal nanoclusters, with LASP-style data parsing, training, evaluation, and prediction export tools.</p>
 <p><a href="https://github.com/learningmatter-mit/AtomisticSkills">learningmatter-mit/AtomisticSkills</a> — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigravity, Hermes Agent, etc)</p>
 <p><a href="https://github.com/AI4QC/ChemTriage">AI4QC/ChemTriage</a> — ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models (arXiv:2611.37553)</p>
@@ -162,4 +162,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-14T14:07:46.451059+00:00 · UTC.
+Snapshot: 2026-12-15T19:32:55.612872+00:00 · UTC.
