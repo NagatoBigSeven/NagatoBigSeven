@@ -29,7 +29,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/Guyungy/damaihelper">Guyungy/damaihelper</a> — 支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本</p>
 <p><a href="https://github.com/Hisn00w/ASu-skills">Hisn00w/ASu-skills</a> — 🚀面向求职与开发场景的实用 AI Skills 集合，支持简历优化、岗位投递、面试准备与开发提效。</p>
 <p><a href="https://github.com/JimLiu/science-skills">JimLiu/science-skills</a> — </p>
-<p><a href="https://github.com/abxxvrv/spacex-ppt-skill">abxxvrv/spacex-ppt-skill</a> — </p>
 ## Java
 
 <p><a href="https://github.com/freedom-introvert/biliSendCommAntifraud">freedom-introvert/biliSendCommAntifraud</a> — 哔哩发评反诈</p>
@@ -46,7 +45,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a> — Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
 <p><a href="https://github.com/rmyndharis/antigravity-skills">rmyndharis/antigravity-skills</a> — A curated collection of Agent Skills for Google Antigravity</p>
 <p><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
-<p><a href="https://github.com/Fzhiyu1/improv-os">Fzhiyu1/improv-os</a> — 现编OS — 一台不预装任何软件的电脑，每个应用都是 AI 当场现编的 macOS 风格网页OS · An OS where every app is improvised by AI, live</p>
 ## Kotlin
 
 <p><a href="https://github.com/antest1/GotoBrowser">antest1/GotoBrowser</a> — Android Browser for KanColle 2nd Phase (HTML5)</p>
@@ -68,11 +66,11 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## PHP
 
 <p><a href="https://github.com/ZainCheung/netease-cloud-api">ZainCheung/netease-cloud-api</a> — 网易云音乐升级API</p>
-## PowerShell
-
-<p><a href="https://github.com/Kiterlin/anti-defensive-writing">Kiterlin/anti-defensive-writing</a> — Codex skill for removing defensive writing and strengthening prose.</p>
 ## Python
 
+<p><a href="https://github.com/gyf2026/zhao-yang-mao">gyf2026/zhao-yang-mao</a> — 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。</p>
+<p><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.</p>
+<p><a href="https://github.com/vanwayplus/open_solved_jepa">vanwayplus/open_solved_jepa</a> — Open &#x27;Solved JEPA&#x27;</p>
 <p><a href="https://github.com/NanoBioML/nanozyme-kinetics-piml">NanoBioML/nanozyme-kinetics-piml</a> — </p>
 <p><a href="https://github.com/tigerdyger/PaiNN-former-MLFF">tigerdyger/PaiNN-former-MLFF</a> — Hybrid PaiNN-Transformer machine learning force field for metal nanoclusters, with LASP-style data parsing, training, evaluation, and prediction export tools.</p>
 <p><a href="https://github.com/learningmatter-mit/AtomisticSkills">learningmatter-mit/AtomisticSkills</a> — Integrating AtomisticSkills into Agentic IDEs (Cursor, Claude Code, Codex, Google Antigravity, Hermes Agent, etc)</p>
@@ -113,7 +111,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/ok-oldking/ok-script">ok-oldking/ok-script</a> — Vibe Coding Automation Framework</p>
 <p><a href="https://github.com/NVIDIA/SkillSpector">NVIDIA/SkillSpector</a> — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.</p>
 <p><a href="https://github.com/harbor-framework/terminal-bench">harbor-framework/terminal-bench</a> — Measuring and evolving with the frontier of agent work</p>
-<p><a href="https://github.com/deepseek-ai/DeepSpec">deepseek-ai/DeepSpec</a> — DeepSpec: a full-stack codebase for training and evaluating speculative decoding algorithms</p>
 ## Rust
 
 <p><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a> — Professional Antigravity Account Manager &amp; Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</p>
@@ -121,7 +118,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## Shell
 
 <p><a href="https://github.com/ip2a/clash-cli">ip2a/clash-cli</a> — 只需要有订阅链接，在linux命令行中轻松使用clash代理</p>
-<p><a href="https://github.com/rime/plum">rime/plum</a> — 東風破 /plum/: Rime configuration manager and input schema repository</p>
+<p><a href="https://github.com/rime/plum">rime/plum</a> — 東風破 /plum/: Rime 輸入法配方名錄 | Rime recipe catalog</p>
 <p><a href="https://github.com/harbor-framework/terminal-bench-2">harbor-framework/terminal-bench-2</a> — </p>
 ## Swift
 
@@ -134,6 +131,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/gulucaptain/Best-Paper-Writing-Skill">gulucaptain/Best-Paper-Writing-Skill</a> — [Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.</p>
 ## TypeScript
 
+<p><a href="https://github.com/ZiChuanLan/freebie-radar">ZiChuanLan/freebie-radar</a> — 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送</p>
 <p><a href="https://github.com/Misakago/langcore-live2d-studio">Misakago/langcore-live2d-studio</a> — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台</p>
 <p><a href="https://github.com/stablyai/orca">stablyai/orca</a> — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
 <p><a href="https://github.com/XiaoDuoYa/codex-with-chatgpt">XiaoDuoYa/codex-with-chatgpt</a> — ChatGPT thinks. Codex works. Use ChatGPT as the planning brain while keeping the Codex harness.</p>
@@ -162,4 +160,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-16T11:44:39.107901+00:00 · UTC.
+Snapshot: 2026-12-17T05:53:13.818622+00:00 · UTC.
