@@ -627,7 +627,8 @@ CatDT 的 AdsorbDiff 模块样例。左图为初始结构，右图为采样后�
 <a href="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml" title="查看论文与引用更新工作流"><img src="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml/badge.svg" height="20" alt="README 更新工作流状态" /></a>
 
 <!-- QUOTE:START -->
-> “探索未知，步履不停。”
+> “柳庭风静人眠昼，昼眠人静风庭柳。”  
+> —— *苏轼 《菩萨蛮·回文夏闺怨》*
 <!-- QUOTE:END -->
 
 </div>
