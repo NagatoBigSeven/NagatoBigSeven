@@ -285,7 +285,7 @@
     {
       "name": "shd101wyy/vscode-markdown-preview-enhanced",
       "url": "https://github.com/shd101wyy/vscode-markdown-preview-enhanced",
-      "language": "TypeScript",
+      "language": "JavaScript",
       "description": "One of the \"BEST\" markdown preview extensions for Visual Studio Code"
     },
     {
