@@ -36,7 +36,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## JavaScript
 
 <p><a href="https://github.com/heydamir/unslop">heydamir/unslop</a> — A Claude skill that turns vibecoded, AI-looking UI into a designed interface</p>
-<p><a href="https://github.com/RMvdesi/obsidian-prism">RMvdesi/obsidian-prism</a> — Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots &amp; dual-mode thought suite for Antigravity (GPL-3.0)</p>
+<p><a href="https://github.com/RMvdesi/obsidian-prism">RMvdesi/obsidian-prism</a> — Modular optical UI, Borealis theme DLC gallery, 30 on-demand channels, 11 locales, 512K vial &amp; Codex workflow suite for Antigravity (GPL-3.0)</p>
 <p><a href="https://github.com/jing1312/nature-figure-skill">jing1312/nature-figure-skill</a> — 追求每一张图的完美，支持直接修改图片，让每一张图都经得起审稿人的追问</p>
 <p><a href="https://github.com/c1overzz/dsh-bili-scroll">c1overzz/dsh-bili-scroll</a> — DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你</p>
 <p><a href="https://github.com/shd101wyy/vscode-markdown-preview-enhanced">shd101wyy/vscode-markdown-preview-enhanced</a> — One of the &quot;BEST&quot; markdown preview extensions for Visual Studio Code</p>
@@ -160,4 +160,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-20T05:01:44.926142+00:00 · UTC.
+Snapshot: 2026-12-21T05:42:26.133212+00:00 · UTC.
