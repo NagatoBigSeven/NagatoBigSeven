@@ -94,7 +94,7 @@
       "name": "Guyungy/damaihelper",
       "url": "https://github.com/Guyungy/damaihelper",
       "language": "HTML",
-      "description": "支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本"
+      "description": "DamaiHelper AI · 开源大麦抢票助手｜AI 偏好识别、场次与票档备选、定时启动 Chrome 选票、海报 OCR、可选 Ollama。本机执行，手动确认订单。"
     },
     {
       "name": "WECENG/ticket-purchase",

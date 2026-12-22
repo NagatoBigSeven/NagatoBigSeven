@@ -26,7 +26,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/zakelfassi/hfpaper">zakelfassi/hfpaper</a> — CLI for Hugging Face Papers API — search, read, and explore AI research papers from the terminal</p>
 ## HTML
 
-<p><a href="https://github.com/Guyungy/damaihelper">Guyungy/damaihelper</a> — 支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本</p>
+<p><a href="https://github.com/Guyungy/damaihelper">Guyungy/damaihelper</a> — DamaiHelper AI · 开源大麦抢票助手｜AI 偏好识别、场次与票档备选、定时启动 Chrome 选票、海报 OCR、可选 Ollama。本机执行，手动确认订单。</p>
 <p><a href="https://github.com/Hisn00w/ASu-skills">Hisn00w/ASu-skills</a> — 🚀面向求职与开发场景的实用 AI Skills 集合，支持简历优化、岗位投递、面试准备与开发提效。</p>
 <p><a href="https://github.com/JimLiu/science-skills">JimLiu/science-skills</a> — </p>
 ## Java
@@ -160,4 +160,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-21T05:42:26.133212+00:00 · UTC.
+Snapshot: 2026-12-22T06:44:35.081937+00:00 · UTC.
