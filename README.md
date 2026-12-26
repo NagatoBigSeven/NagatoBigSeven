@@ -628,7 +628,8 @@ Only public WakaTime records are used. Until connected, no hours are shown; the 
 <a href="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml" title="View paper and quote update workflow"><img src="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml/badge.svg" height="20" alt="README update workflow status" /></a>
 
 <!-- QUOTE:START -->
-> “探索未知，步履不停。”
+> “The only thing we have to fear is fear itself.”  
+> —— *Franklin D. Roosevelt*
 <!-- QUOTE:END -->
 
 </div>

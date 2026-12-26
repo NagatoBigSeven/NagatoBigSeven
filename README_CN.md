@@ -627,7 +627,8 @@ CatDT 的 AdsorbDiff 模块样例。左图为初始结构，右图为采样后�
 <a href="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml" title="查看论文与引用更新工作流"><img src="https://github.com/NagatoBigSeven/NagatoBigSeven/actions/workflows/daily_update.yml/badge.svg" height="20" alt="README 更新工作流状态" /></a>
 
 <!-- QUOTE:START -->
-> “探索未知，步履不停。”
+> “我能尽心奉献的别无他物，只有热血、辛劳、眼泪和汗水。”  
+> —— *丘吉尔 《丘吉尔的下院就职演讲》*
 <!-- QUOTE:END -->
 
 </div>
