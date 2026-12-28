@@ -16,7 +16,7 @@
       "name": "teee000/Roll-JEPA",
       "url": "https://github.com/teee000/Roll-JEPA",
       "language": "Python",
-      "description": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090."
+      "description": "Roll-JEPA learns compact, control-relevant visual representations end to end for robot control. For example, a ~20M-parameter policy achieves 96.7% on 40 LIBERO tasks after two hours of training on one RTX 5090."
     },
     {
       "name": "vanwayplus/open_solved_jepa",

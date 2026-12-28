@@ -70,7 +70,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## Python
 
 <p><a href="https://github.com/gyf2026/zhao-yang-mao">gyf2026/zhao-yang-mao</a> — 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。</p>
-<p><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.</p>
+<p><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — Roll-JEPA learns compact, control-relevant visual representations end to end for robot control. For example, a ~20M-parameter policy achieves 96.7% on 40 LIBERO tasks after two hours of training on one RTX 5090.</p>
 <p><a href="https://github.com/vanwayplus/open_solved_jepa">vanwayplus/open_solved_jepa</a> — Open &#x27;Solved JEPA&#x27;</p>
 <p><a href="https://github.com/NanoBioML/nanozyme-kinetics-piml">NanoBioML/nanozyme-kinetics-piml</a> — </p>
 <p><a href="https://github.com/tigerdyger/PaiNN-former-MLFF">tigerdyger/PaiNN-former-MLFF</a> — Hybrid PaiNN-Transformer machine learning force field for metal nanoclusters, with LASP-style data parsing, training, evaluation, and prediction export tools.</p>
@@ -160,4 +160,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-27T05:46:52.668046+00:00 · UTC.
+Snapshot: 2026-12-28T06:36:15.697157+00:00 · UTC.
