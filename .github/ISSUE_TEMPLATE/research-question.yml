@@ -4,7 +4,7 @@ title: "[Research] "
 body:
   - type: markdown
     attributes:
-      value: "This issue is public. For private collaboration, email zzmhkust@gmail.com. Project bugs belong in the relevant project repository. / 此处公开可见；私密合作请邮件联系，项目缺陷请提交到对应项目仓库。"
+      value: "This issue is public. For private collaboration, email zongminz@acm.org. Project bugs belong in the relevant project repository. / 此处公开可见；私密合作请邮件联系，项目缺陷请提交到对应项目仓库。"
   - type: input
     id: topic
     attributes:

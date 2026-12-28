@@ -209,7 +209,7 @@ def research(lang):
         f'{explanation} [{source_label}]({FACTS["pt_source"]}) · [XYZ](./assets/pt111-example.xyz)',
         f'<a href="{FACTS["catdt_example_source"]}"><img src="{base}initial_structure.png" width="46%" alt="AdsorbDiff Cu111_CO · initial structure" /> <img src="{base}diffused_structure.png" width="46%" alt="AdsorbDiff Cu111_CO · diffused structure" /></a>',
         f'{catdt} [{source_label}]({FACTS["catdt_example_source"]})', '</details>',
-        f"[💬 {'公开科研交流' if cn else 'Ask a public research question'}](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ {'私密合作联系' if cn else 'Private collaboration'}](mailto:zzmhkust@gmail.com)"
+        f"[💬 {'公开科研交流' if cn else 'Ask a public research question'}](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ {'私密合作联系' if cn else 'Private collaboration'}](mailto:zongminz@acm.org)"
     ])
 
 

@@ -10,11 +10,11 @@
 
 <p>
 <a href="https://nagatobigseven.github.io/" title="Website"><img src="./assets/badges/website-cn.svg" height="20" alt="Website" /></a>
-<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261214-1" title="Resume"><img src="./assets/badges/resume-cn.svg" height="20" alt="Resume" /></a>
+<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261229" title="Resume"><img src="./assets/badges/resume-cn.svg" height="20" alt="Resume" /></a>
 <a href="https://scholar.google.com/citations?user=2yrrFZkAAAAJ" title="Google Scholar"><img src="./assets/badges/scholar-cn.svg" height="20" alt="Google Scholar" /></a>
 <a href="https://orcid.org/0009-0003-7179-3175" title="ORCID"><img src="./assets/badges/orcid.svg" height="20" alt="ORCID" /></a>
 <a href="https://openreview.net/profile?id=~Zongmin_Zhang2" title="OpenReview"><img src="./assets/badges/openreview-cn.svg" height="20" alt="OpenReview" /></a>
-<a href="mailto:zzmhkust@gmail.com" title="Email"><img src="./assets/badges/email-cn.svg" height="20" alt="Email" /></a>
+<a href="mailto:zongminz@acm.org" title="zongminz@acm.org"><img src="./assets/badges/email-cn.svg" height="20" alt="zongminz@acm.org" /></a>
 <a href="https://www.linkedin.com/in/zongmin-zhang/" title="LinkedIn"><img src="./assets/badges/linkedin-cn.svg" height="20" alt="LinkedIn" /></a>
 <a href="https://x.com/zongmin_zhang" title="X"><img src="./assets/badges/x.svg" height="20" alt="X" /></a>
 </p>
@@ -97,7 +97,7 @@
 
 </details>
 
-欢迎[来信交流科研合作](mailto:zzmhkust@gmail.com)，也可以浏览我的[个人学术主页](https://nagatobigseven.github.io/)。
+欢迎来信交流科研合作 [zongminz@acm.org](mailto:zongminz@acm.org)，也可以浏览我的[个人学术主页](https://nagatobigseven.github.io/)。
 
 <br/>
 
@@ -283,7 +283,7 @@ CatDT 的 AdsorbDiff 模块样例。左图为初始结构，右图为采样后�
 
 </details>
 
-[💬 公开科研交流](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ 私密合作联系](mailto:zzmhkust@gmail.com)
+[💬 公开科研交流](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ 私密合作联系](mailto:zongminz@acm.org)
 <!-- SHOWROOM:END -->
 
 ---

@@ -10,11 +10,11 @@
 
 <p>
 <a href="https://nagatobigseven.github.io/" title="Website"><img src="./assets/badges/website-en.svg" height="20" alt="Website" /></a>
-<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261214-1" title="Resume"><img src="./assets/badges/resume-en.svg" height="20" alt="Resume" /></a>
+<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261229" title="Resume"><img src="./assets/badges/resume-en.svg" height="20" alt="Resume" /></a>
 <a href="https://scholar.google.com/citations?user=2yrrFZkAAAAJ" title="Google Scholar"><img src="./assets/badges/scholar-en.svg" height="20" alt="Google Scholar" /></a>
 <a href="https://orcid.org/0009-0003-7179-3175" title="ORCID"><img src="./assets/badges/orcid.svg" height="20" alt="ORCID" /></a>
 <a href="https://openreview.net/profile?id=~Zongmin_Zhang2" title="OpenReview"><img src="./assets/badges/openreview-en.svg" height="20" alt="OpenReview" /></a>
-<a href="mailto:zzmhkust@gmail.com" title="Email"><img src="./assets/badges/email-en.svg" height="20" alt="Email" /></a>
+<a href="mailto:zongminz@acm.org" title="zongminz@acm.org"><img src="./assets/badges/email-en.svg" height="20" alt="zongminz@acm.org" /></a>
 <a href="https://www.linkedin.com/in/zongmin-zhang/" title="LinkedIn"><img src="./assets/badges/linkedin-en.svg" height="20" alt="LinkedIn" /></a>
 <a href="https://x.com/zongmin_zhang" title="X"><img src="./assets/badges/x.svg" height="20" alt="X" /></a>
 </p>
@@ -97,7 +97,7 @@ I co-founded the **HKUST AI for Chemistry Club** and serve as vice president. I 
 
 </details>
 
-[Email me](mailto:zzmhkust@gmail.com) about research collaborations or [browse my academic website](https://nagatobigseven.github.io/).
+Email me at [zongminz@acm.org](mailto:zongminz@acm.org) about research collaborations or [browse my academic website](https://nagatobigseven.github.io/).
 
 <br/>
 
@@ -283,7 +283,7 @@ CatDT’s AdsorbDiff example shows the initial structure on the left and the sam
 
 </details>
 
-[💬 Ask a public research question](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ Private collaboration](mailto:zzmhkust@gmail.com)
+[💬 Ask a public research question](https://github.com/NagatoBigSeven/NagatoBigSeven/issues/new?template=research-question.yml) · [✉️ Private collaboration](mailto:zongminz@acm.org)
 <!-- SHOWROOM:END -->
 
 ---
