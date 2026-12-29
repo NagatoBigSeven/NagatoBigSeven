@@ -9,7 +9,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 ## C#
 
 <p><a href="https://github.com/ChivaLryCieux/Aftermath">ChivaLryCieux/Aftermath</a> — Aftermath, one of 2025 Tongji D&amp;I game design programs, made with Unity 2022.</p>
-<p><a href="https://github.com/2dust/v2rayN">2dust/v2rayN</a> — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others</p>
 ## C++
 
 <p><a href="https://github.com/fcitx/fcitx5-rime">fcitx/fcitx5-rime</a> — Rime (中州韵) support for fcitx5</p>
@@ -48,6 +47,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a> — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</p>
 ## Kotlin
 
+<p><a href="https://github.com/Eynnzerr/TelemetryCleaner">Eynnzerr/TelemetryCleaner</a> — 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块</p>
 <p><a href="https://github.com/antest1/GotoBrowser">antest1/GotoBrowser</a> — Android Browser for KanColle 2nd Phase (HTML5)</p>
 <p><a href="https://github.com/osfans/trime">osfans/trime</a> — 同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android</p>
 ## Markdown
@@ -69,6 +69,7 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/ZainCheung/netease-cloud-api">ZainCheung/netease-cloud-api</a> — 网易云音乐升级API</p>
 ## Python
 
+<p><a href="https://github.com/rddmwmddr/android-ad-cleaner">rddmwmddr/android-ad-cleaner</a> — 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。</p>
 <p><a href="https://github.com/gyf2026/zhao-yang-mao">gyf2026/zhao-yang-mao</a> — 找羊毛 · 通用 Agent 技能（WorkBuddy / Claude Code / 任意支持 skills 的客户端）：帮你把想要的东西买到最佳优惠，全网比价、核对历史低价、算清券后到手价，顺带捞银行立减金、话费红包、免费试用、AI 免费额度。全程只读不下单，同款只推一次。</p>
 <p><a href="https://github.com/teee000/Roll-JEPA">teee000/Roll-JEPA</a> — Roll-JEPA learns compact, control-relevant visual representations end to end for robot control. For example, a ~20M-parameter policy achieves 96.7% on 40 LIBERO tasks after two hours of training on one RTX 5090.</p>
 <p><a href="https://github.com/vanwayplus/open_solved_jepa">vanwayplus/open_solved_jepa</a> — Open &#x27;Solved JEPA&#x27;</p>
@@ -139,7 +140,6 @@ Latest 100 publicly starred repositories, grouped by GitHub primary language. Bo
 <p><a href="https://github.com/morluto/rea">morluto/rea</a> — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</p>
 <p><a href="https://github.com/hicccc77/WeFlow">hicccc77/WeFlow</a> — WeFlow - 一个本地的微信聊天记录导出和年度报告应用</p>
 <p><a href="https://github.com/langchain-ai/openwiki">langchain-ai/openwiki</a> — OpenWiki is a CLI that writes and maintains agent documentation for your codebase.</p>
-<p><a href="https://github.com/xingwudao/xquant-beginner">xingwudao/xquant-beginner</a> — 《XQuant：人人都是量化交易员》量化交易入门与自学开源书：用 AI 和 Python 从零跑通策略回测、风险评估、交易执行和因子研究。</p>
 ## Typst
 
 <p><a href="https://github.com/shinaoka/agentic-ai-coding-rust">shinaoka/agentic-ai-coding-rust</a> — Lecture slides: Agentic AI Coding × Rust (物理屋のための機械学習講義 #22)</p>
@@ -160,4 +160,4 @@ Public GitHub commits to AdsMind, ChemTriage, CatDT. Up to 100 contributors per 
 <a href="https://github.com/smoakvescio"><img src="https://avatars.githubusercontent.com/u/314697893?v=4" width="48" height="48" alt="smoakvescio" /></a> smoakvescio · AI4QC/catdt-gs<br />
 <a href="https://github.com/szl666"><img src="https://avatars.githubusercontent.com/u/44625390?v=4" width="48" height="48" alt="szl666" /></a> szl666 · AI4QC/catdt-gs<br />
 
-Snapshot: 2026-12-28T06:36:15.697157+00:00 · UTC.
+Snapshot: 2026-12-29T07:08:58.242123+00:00 · UTC.
