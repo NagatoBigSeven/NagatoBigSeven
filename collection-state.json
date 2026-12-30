@@ -13,10 +13,10 @@
       "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块"
     },
     {
-      "name": "ZiChuanLan/freebie-radar",
-      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "name": "ZiChuanLan/Resource-radar",
+      "url": "https://github.com/ZiChuanLan/Resource-radar",
       "language": "TypeScript",
-      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手"
+      "description": "资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 + 适配Muse和hermes等个人助手"
     },
     {
       "name": "gyf2026/zhao-yang-mao",
