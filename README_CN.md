@@ -10,7 +10,7 @@
 
 <p>
 <a href="https://nagatobigseven.github.io/" title="Website"><img src="./assets/badges/website-cn.svg" height="20" alt="Website" /></a>
-<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20261229" title="Resume"><img src="./assets/badges/resume-cn.svg" height="20" alt="Resume" /></a>
+<a href="https://nagatobigseven.github.io/assets/CV_Zongmin.pdf?v=20270101" title="Resume"><img src="./assets/badges/resume-cn.svg" height="20" alt="Resume" /></a>
 <a href="https://scholar.google.com/citations?user=2yrrFZkAAAAJ" title="Google Scholar"><img src="./assets/badges/scholar-cn.svg" height="20" alt="Google Scholar" /></a>
 <a href="https://orcid.org/0009-0003-7179-3175" title="ORCID"><img src="./assets/badges/orcid.svg" height="20" alt="ORCID" /></a>
 <a href="https://openreview.net/profile?id=~Zongmin_Zhang2" title="OpenReview"><img src="./assets/badges/openreview-cn.svg" height="20" alt="OpenReview" /></a>
@@ -253,7 +253,7 @@
 | # | 论文标题 | 状态 |
 |:-:|:------|:------|
 | 1 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | 预印本 · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
-| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | 中修后已返投 *Machine Learning: Science and Technology* · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
+| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | 已获《*Machine Learning: Science and Technology*》预接收 · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
 | 3 | **Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin** | 大修后已返投 *Nature Communications* · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
 | 4 | **From Knowledge to Action:** Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry | [arXiv:2605.03205](https://arxiv.org/abs/2605.03205) |
 <!-- PAPERS:END -->
