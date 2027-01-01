@@ -10,8 +10,13 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
-# Add IDs only after the owner confirms authorship.
-CONFIRMED_IDS = ("2611.37553", "2606.19152", "2606.05050", "2605.03205")
+# Keep owner-confirmed papers in CV order for both profile languages.
+CONFIRMED_IDS = (
+    "2606.19152",  # AdsMind
+    "2611.37553",  # ChemTriage
+    "2606.05050",  # CatDT
+    "2605.03205",  # LLM Hackathon
+)
 AUTHOR = "Zongmin Zhang"
 NS = {"atom": "http://www.w3.org/2005/Atom"}
 START, END = "<!-- PAPERS:START -->", "<!-- PAPERS:END -->"
@@ -70,7 +75,7 @@ def parse_feed(data):
         papers[paper_id] = {"title": title, "arxiv_id": paper_id, "published": date}
     if set(papers) != set(CONFIRMED_IDS):
         raise ValueError("Incomplete arXiv response; keeping both existing README tables")
-    return sorted(papers.values(), key=lambda paper: paper["published"], reverse=True)
+    return [papers[paper_id] for paper_id in CONFIRMED_IDS]
 
 
 def is_transient_error(error):

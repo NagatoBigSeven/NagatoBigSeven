@@ -15,6 +15,13 @@ def feed(ids=p.CONFIRMED_IDS, author=p.AUTHOR, title="Paper: title"):
 
 
 class PaperTests(unittest.TestCase):
+    def test_cv_order_overrides_feed_order_and_publication_dates(self):
+        # Simulate a newest-first feed with ChemTriage ahead of AdsMind.
+        data = feed(ids=sorted(p.CONFIRMED_IDS, reverse=True))
+        data = data.replace(b'2026-06-01', b'2026-11-27', 1)
+        papers = p.parse_feed(data)
+        self.assertEqual([paper["arxiv_id"] for paper in papers], list(p.CONFIRMED_IDS))
+
     def test_rejects_same_name_unconfirmed_paper(self):
         with self.assertRaises(ValueError):
             p.parse_feed(feed((*p.CONFIRMED_IDS, "2505.04488"), title="Language model agent chemistry"))

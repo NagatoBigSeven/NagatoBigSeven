@@ -25,8 +25,9 @@ request with default certificate validation. Missing papers, changed author
 names, malformed feeds or missing README markers stop the update with a nonzero
 exit status, preserving the existing tables on source/validation failure.
 Review statuses remain manually maintained by the owner; arXiv does not verify
-submission, review or acceptance status. Dates used for ordering are first
-submission dates, not revision dates. Run the updater checks with:
+submission, review or acceptance status. Both tables follow the CV order
+specified by `CONFIRMED_IDS`. Insert each new ID in its intended display position.
+Run the updater checks with:
 
 ```text
 python -m unittest discover -s .github/scripts -p "test_update_papers.py"

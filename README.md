@@ -252,8 +252,8 @@ As second author, I built coding-agent baselines and ran ablations to study how 
 <!-- PAPERS:START -->
 | # | Paper | Status |
 |:-:|:------|:------|
-| 1 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | Preprint · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
-| 2 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Provisionally accepted by *Machine Learning: Science and Technology* · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
+| 1 | **AdsMind:** A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces | Provisionally accepted by *Machine Learning: Science and Technology* · [arXiv:2606.19152](https://arxiv.org/abs/2606.19152) |
+| 2 | **ChemTriage:** Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models | Preprint · [arXiv:2611.37553](https://arxiv.org/abs/2611.37553) |
 | 3 | **Autonomous heterogeneous catalyst discovery with a self-evolving multi-agent digital twin** | Resubmitted to *Nature Communications* after major revision · [arXiv:2606.05050](https://arxiv.org/abs/2606.05050) |
 | 4 | **From Knowledge to Action:** Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry | [arXiv:2605.03205](https://arxiv.org/abs/2605.03205) |
 <!-- PAPERS:END -->
